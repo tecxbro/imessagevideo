@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "stage_passed": true,
+  "all_families_exercised": false,
+  "passed": false,
+  "available_families": [],
+  "top_three_recall": null,
+  "cases": [
+    {
+      "id": "meal-choice",
+      "brief": "She has made up her mind about dinner. Leave the alternatives on screen so I can tell which place she's going to.",
+      "family": "row-selection",
+      "critical": true,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "appointment",
+      "brief": "Visually confirm that Tuesday at two is the appointment I picked out of the list.",
+      "family": "row-selection",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "station",
+      "brief": "We're looking at several stops. Mark the destination I chose without closing the list.",
+      "family": "row-selection",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "pickup",
+      "brief": "Three pickup times are still visible. Make the last one the confirmed option.",
+      "family": "row-selection",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "bill",
+      "brief": "Show that my friend liked the request for their share of dinner. Keep the response attached to that payment.",
+      "family": "card-reaction",
+      "critical": true,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "rent",
+      "brief": "Let the roommate acknowledge the rent card with a like directly on it.",
+      "family": "card-reaction",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "birthday-cash",
+      "brief": "My sister reacts to the money I sent. Keep the exchange in the thread with the little symbol on the payment.",
+      "family": "card-reaction",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "gift-response",
+      "brief": "The recipient gives my gift card a thumbs up. No new chat bubble should appear.",
+      "family": "card-reaction",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "catalog-peek",
+      "brief": "Keep the collection title in place while I drag the first bag aside to see another style.",
+      "family": "shopping-swipe",
+      "critical": true,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "sneakers",
+      "brief": "Browse from one sneaker to its neighbor with my finger, leaving the store heading pinned.",
+      "family": "shopping-swipe",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "next-look",
+      "brief": "Run through the next outfits sideways in the conversation. The shop name at the top stays put.",
+      "family": "shopping-swipe",
+      "critical": false,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "wrong-cash",
+      "brief": "Open the money request and show its full transaction history.",
+      "family": null,
+      "critical": true,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "wrong-restaurant",
+      "brief": "Give me turn-by-turn directions to the cafe after I leave the list.",
+      "family": null,
+      "critical": true,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    },
+    {
+      "id": "wrong-shopping",
+      "brief": "Spin the handbag completely around on a pedestal so we see the stitching at the back.",
+      "family": null,
+      "critical": true,
+      "expect_at_this_edition": null,
+      "ranking": [],
+      "decision": "no-fit",
+      "chosen_revision": null,
+      "passed": true
+    }
+  ]
+}

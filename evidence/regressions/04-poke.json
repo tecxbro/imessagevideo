@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "kind": "replay",
+  "passed": false,
+  "failures": [
+    "restaurant selection check: State change differs by more than one frame",
+    "Decoded audio samples, format, start, or presentation tail differ"
+  ],
+  "reference_sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f",
+  "candidate_sha256": "1f32694052d966a0cc58deeed2bb002ce6628999ab871434b6ace475fe869f73",
+  "ledger_sha256": "aacd3e2fbdb7d3136c916c0396e52d11de411aff568cb6c45ea4d1464af421cf",
+  "scope": "film",
+  "clock": {
+    "passed": true,
+    "errors": [],
+    "frames": 1283,
+    "reference_frames": 1283,
+    "candidate_frames": 1283,
+    "maximum_pts_error_seconds": "0",
+    "reference_start_pts": "0",
+    "candidate_start_pts": "0",
+    "reference_end_pts": "1284283/30000",
+    "candidate_end_pts": "1284283/30000",
+    "same_size": true
+  },
+  "picture": {
+    "checked_frames": 1283,
+    "mean_mae": 3.961702678405326,
+    "worst_cell": {
+      "mae": 54.13274,
+      "reference_frame": 127,
+      "row": 2,
+      "column": 5
+    },
+    "grid_file": "04-poke.grid.tsv",
+    "grid_sha256": "d30bff9575a0c8260dea8aed158e9f81219bff6d07281c6b482fd93258aa3593"
+  },
+  "actors": [
+    {
+      "id": "restaurant selection check",
+      "passed": false,
+      "failures": [
+        "State change differs by more than one frame"
+      ],
+      "reference_states": [
+        [
+          625,
+          false
+        ],
+        [
+          633,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          false
+        ],
+        [
+          645,
+          true
+        ]
+      ],
+      "worst_geometry_px": 2,
+      "worst_geometry_frame": 645,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 626,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 627,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 628,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 629,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 630,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 631,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 632,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1088,
+            478,
+            58,
+            56
+          ]
+        },
+        {
+          "frame": 646,
+          "reference_xywh": [
+            1089,
+            477,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1088,
+            478,
+            58,
+            56
+          ]
+        },
+        {
+          "frame": 647,
+          "reference_xywh": [
+            1089,
+            478,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1088,
+            478,
+            58,
+            58
+          ]
+        },
+        {
+          "frame": 648,
+          "reference_xywh": [
+            1089,
+            480,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1088,
+            480,
+            58,
+            58
+          ]
+        },
+        {
+          "frame": 649,
+          "reference_xywh": [
+            1089,
+            483,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1088,
+            484,
+            58,
+            56
+          ]
+        },
+        {
+          "frame": 650,
+          "reference_xywh": [
+            1089,
+            487,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1088,
+            488,
+            58,
+            56
+          ]
+        }
+      ],
+      "shared_visible_frames": 6,
+      "worst_roi_mae": 12.0909,
+      "worst_roi_frame": 644
+    }
+  ],
+  "audio": {
+    "mode": "exact",
+    "checked": true,
+    "passed": false,
+    "reference": [
+      {
+        "sample_clock_anchors": [
+          [
+            0,
+            "0"
+          ]
+        ],
+        "channels": 2,
+        "layout": "stereo",
+        "sample_rate": 48000,
+        "start": "0",
+        "duration": "16072/375",
+        "samples_per_channel": 2057216,
+        "decoded_pcm_sha256": "bf091c0a20b59d3ffe50c56ea3e2b97486e61cf4dd38c0911d660a95f7ea9cf8"
+      }
+    ],
+    "candidate": [
+      {
+        "sample_clock_anchors": [
+          [
+            0,
+            "0"
+          ]
+        ],
+        "channels": 2,
+        "layout": "stereo",
+        "sample_rate": 48000,
+        "start": "0",
+        "duration": "5352/125",
+        "samples_per_channel": 2055168,
+        "decoded_pcm_sha256": "aa3f0d653c93c3fb184a92312c6475f5f2ff0ddec0075f331601bccaa76652d6"
+      }
+    ]
+  }
+}

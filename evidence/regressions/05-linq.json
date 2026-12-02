@@ -1,0 +1,380 @@
+{
+  "schema": 1,
+  "kind": "replay",
+  "passed": false,
+  "failures": [
+    "Cash card reaction: State sequence mismatch",
+    "Cash card reaction: No frame shows this actor in both inputs"
+  ],
+  "reference_sha256": "86e22e698e141c5c2a161977289be1335bb0c0a1dd98769c4c146fcd57bbf2eb",
+  "candidate_sha256": "71a3d6661c13235b09e116a9364184b4adbc14bb932ebea7952928a526c73663",
+  "ledger_sha256": "45eded1cedddcd18f69992fa000bde5b22233851b9af47898a47689f7f333403",
+  "scope": "film",
+  "clock": {
+    "passed": true,
+    "errors": [],
+    "frames": 1458,
+    "reference_frames": 1458,
+    "candidate_frames": 1458,
+    "maximum_pts_error_seconds": "0",
+    "reference_start_pts": "0",
+    "candidate_start_pts": "0",
+    "reference_end_pts": "243/5",
+    "candidate_end_pts": "243/5",
+    "same_size": true
+  },
+  "picture": {
+    "checked_frames": 1458,
+    "mean_mae": 2.738113136507921,
+    "worst_cell": {
+      "mae": 33.44419,
+      "reference_frame": 861,
+      "row": 4,
+      "column": 7
+    },
+    "grid_file": "05-linq.grid.tsv",
+    "grid_sha256": "b768c4193e9bd490db06c8e4c3954ae4e3af3e405cc1d8d5ed31ee71bd5ee95f"
+  },
+  "actors": [
+    {
+      "id": "Cash card reaction",
+      "passed": false,
+      "failures": [
+        "State sequence mismatch",
+        "No frame shows this actor in both inputs"
+      ],
+      "reference_states": [
+        [
+          723,
+          false
+        ],
+        [
+          733,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          723,
+          false
+        ]
+      ],
+      "worst_geometry_px": 0,
+      "worst_geometry_frame": null,
+      "landmarks": [
+        {
+          "frame": 723,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 724,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 725,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 726,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 727,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 728,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 729,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 730,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 731,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 732,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 733,
+          "reference_xywh": [
+            568,
+            352,
+            23,
+            23
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 734,
+          "reference_xywh": [
+            560,
+            346,
+            29,
+            28
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 735,
+          "reference_xywh": [
+            560,
+            346,
+            29,
+            28
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 736,
+          "reference_xywh": [
+            546,
+            333,
+            43,
+            39
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 737,
+          "reference_xywh": [
+            526,
+            312,
+            62,
+            60
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 738,
+          "reference_xywh": [
+            516,
+            300,
+            72,
+            72
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 739,
+          "reference_xywh": [
+            510,
+            294,
+            77,
+            78
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 740,
+          "reference_xywh": [
+            510,
+            294,
+            77,
+            77
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 741,
+          "reference_xywh": [
+            506,
+            290,
+            81,
+            81
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 742,
+          "reference_xywh": [
+            504,
+            288,
+            83,
+            83
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 743,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 744,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 745,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 746,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 747,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 748,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 749,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 750,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 751,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 752,
+          "reference_xywh": [
+            502,
+            286,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 753,
+          "reference_xywh": [
+            502,
+            285,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        },
+        {
+          "frame": 754,
+          "reference_xywh": [
+            502,
+            285,
+            85,
+            85
+          ],
+          "candidate_xywh": null
+        }
+      ],
+      "shared_visible_frames": 0,
+      "worst_roi_mae": 42.1222,
+      "worst_roi_frame": 745
+    }
+  ],
+  "audio": {
+    "mode": "exact",
+    "checked": true,
+    "passed": true,
+    "reference": [
+      {
+        "sample_clock_anchors": [
+          [
+            0,
+            "0"
+          ]
+        ],
+        "channels": 2,
+        "layout": "stereo",
+        "sample_rate": 44100,
+        "start": "0",
+        "duration": "535771/11025",
+        "samples_per_channel": 2143232,
+        "decoded_pcm_sha256": "8c431c76b2283b63271669cd160cd218deb6d3df4b12a1cb137cb72ae36cc9b1"
+      }
+    ],
+    "candidate": [
+      {
+        "sample_clock_anchors": [
+          [
+            0,
+            "0"
+          ]
+        ],
+        "channels": 2,
+        "layout": "stereo",
+        "sample_rate": 44100,
+        "start": "0",
+        "duration": "535771/11025",
+        "samples_per_channel": 2143232,
+        "decoded_pcm_sha256": "8c431c76b2283b63271669cd160cd218deb6d3df4b12a1cb137cb72ae36cc9b1"
+      }
+    ]
+  }
+}
