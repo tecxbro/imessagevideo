@@ -1,0 +1,30 @@
+{
+  "active": "1f132909792ff540501385f91d37ef20629c55b7",
+  "candidate": "1f132909792ff540501385f91d37ef20629c55b7",
+  "patches": [
+    {
+      "patch": "01-composer.patch",
+      "applies": true,
+      "output": "patching file 'registry/imessage/ios-composer.tsx'\n"
+    },
+    {
+      "patch": "02-tapback.patch",
+      "applies": true,
+      "output": "patching file 'registry/imessage/tapback.tsx'\n"
+    },
+    {
+      "patch": "03-keyboard.patch",
+      "applies": true,
+      "output": "patching file 'registry/imessage/ios-software-keyboard.tsx'\n"
+    }
+  ],
+  "eligible": false,
+  "unchanged_active_pin": true,
+  "required_independent_checks": [
+    "candidate pristine native fixtures",
+    "candidate with series against local donors",
+    "each patch removed individually against its regression fixture",
+    "Paper/export/React drift for changed components",
+    "affected film replay and release gates"
+  ]
+}

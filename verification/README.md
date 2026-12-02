@@ -30,7 +30,7 @@ python verification/media.py transfer path/to/baseline.mp4 path/to/substitution.
 
 The independent transfer ledger pins `reference_sha256` to the baseline render and declares `audio`, `noise_floor` in RGB code values, `outside_changed_fraction` and `edits`. Prefer losslessly rendered comparison evidence and a zero outside budget. Each edit contains an id, interval, authorized ROI, positive `min_changed_fraction` and a witness. The verifier measures changed pixels throughout the timeline, checks areas outside all authorized rectangles on every frame and requires the edited content to meet its witness. Use a transfer specifically chosen to distinguish an editable implementation from baked visuals.
 
-For a selection transfer, specify `witness.frame`, the same color/geometry detector fields as a replay actor, and the independently expected `expected_sizes_xywh`. For changed artwork or copy in an unchanged frame, specify `kind: "reference-crop"`, a native-size target `roi`, `frame`, a relative `path` to the expected PNG, its `sha256` and `max_mae`. Generate this expected target independently of the candidate rendering path. The changed render must match the target and the baseline must visibly differ.
+For a selection transfer, specify `witness.frame`, the same color/geometry detector fields as a replay actor, and the independently expected `expected_sizes_xywh`. For changed artwork or copy in an unchanged frame, specify `kind: "reference-crop"`, a native-size target `roi`, `frame`, a relative `path` to the expected PNG, its `sha256` and `max_mae`. For an exact edit to visible copy, use `kind: "text"`, native-size `roi`, `frame`, `baseline` and `expected` strings, and install Tesseract with English data. The verifier reads the pixels independently in both renders. A moving edit mask can use `frame_rois`, one rectangle or null per frame in the interval. Generate expected targets independently of the candidate rendering path. The changed render must match the target and the baseline must visibly differ.
 
 ## Paper drift
 
@@ -39,7 +39,7 @@ python verification/media.py drift path/to/donor-state.png path/to/react-state.p
   --paper path/to/paper-export.png --ledger path/to/drift.json --output path/to/attempt/drift.json
 ```
 
-Export identical viewport, display scale, content, fonts, theme and color profile. The ledger pins the donor state image hash and assigns each static actor its own RGB detector, ROI, positive minimum pixels, `max_rgb_mae` and `max_alpha_mae`. Each of the three pairs must pass. Native-size geometry, per-channel color and alpha measurements and the embedded color profile are recorded. Normalize the three inputs to a shared color-managed export before comparison.
+Export identical viewport, display scale, content, fonts, theme and color profile. The ledger pins the donor state image hash and assigns each static actor its own RGB detector, ROI, positive minimum pixels, `max_rgb_mae` and `max_alpha_mae`. Each of the three pairs must pass. The verifier converts embedded color profiles through LittleCMS to sRGB and interprets untagged delivery RGB as sRGB. Native-size geometry, per-channel color, alpha and original profile hashes are recorded.
 
 ## Reproduce the historical negative tests
 

@@ -1,0 +1,31 @@
+--- a/registry/imessage/tapback.tsx
++++ b/registry/imessage/tapback.tsx
+@@ -358,6 +358,7 @@
+    * already on a message when the conversation opened do not animate; turn it on for one the person
+    * just applied.
+    */
++  donorVariant?: "linq-cash";
+   animateIn?: boolean;
+   /** Scrub the entrance (0..1) instead of playing it. */
+   appearProgress?: number;
+@@ -378,7 +379,7 @@
+  */
+ export const tapbackAppear = { duration: 420, growth: 110, trailDelay: 0 } as const;
+ 
+-export function Tapback({ reaction = "love", emoji, own = true, side = "left", selected = false, count, platform: platformProp, className, onClick, style, children, animateIn = false, appearProgress, ...props }: TapbackProps) {
++export function Tapback({ reaction = "love", emoji, own = true, side = "left", selected = false, count, platform: platformProp, className, onClick, style, children, donorVariant, animateIn = false, appearProgress, ...props }: TapbackProps) {
+   const contextPlatform = usePlatform();
+   const host = useRef<HTMLSpanElement & HTMLButtonElement>(null);
+   useLayoutEffect(() => {
+@@ -406,7 +407,10 @@
+     return () => balloon.cancel();
+   }, [animateIn, appearProgress]);
+   const platform = platformProp ?? contextPlatform;
+-  const g = balloonGeometry[platform];
++  const native = balloonGeometry[platform];
++  const g: BalloonGeometry = platform === "ios" && donorVariant === "linq-cash"
++    ? { ...native, smallOffset: [-23.35, native.smallOffset[1]] }
++    : native;
+   const fill = own ? "var(--im-tapback-own, #0088ff)" : "var(--im-tapback-theirs, #e9e9eb)";
+   // macOS paints the main circle with the measured opacity ramp and knocks the artwork out of
+   // whatever it laps with a 0.5 pt pane-coloured rim; the trailing circles stay flat and rimless.

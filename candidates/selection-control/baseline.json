@@ -1,0 +1,43 @@
+{
+  "candidate": "candidates/selection-control/entry.json",
+  "width": 92,
+  "height": 92,
+  "frames": 10,
+  "clock": "30000/1001",
+  "actors": [
+    {
+      "actor": "first-state",
+      "id": "restaurant-selection-control",
+      "revision": "candidate",
+      "start": 0,
+      "end": 1,
+      "props": {
+        "selected": false,
+        "x": 13,
+        "y": 11,
+        "previewSurface": {
+          "width": 92,
+          "height": 92,
+          "color": "#fdfdfd"
+        }
+      }
+    },
+    {
+      "actor": "second-state",
+      "id": "restaurant-selection-control",
+      "revision": "candidate",
+      "start": 1,
+      "end": 10,
+      "props": {
+        "selected": true,
+        "x": 13,
+        "y": 11,
+        "previewSurface": {
+          "width": 92,
+          "height": 92,
+          "color": "#fdfdfd"
+        }
+      }
+    }
+  ]
+}

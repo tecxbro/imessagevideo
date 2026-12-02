@@ -1,0 +1,51 @@
+{
+  "source_sha256": "fcbc98fa2f1697da5c947ed59b952128acd1c8f6194ce982c60133a423f1ddaf",
+  "archive_sha256": "5fc7b765f14d140ced0e7242e473e7b7004d2a321571e4d4444dfd604a492711",
+  "clock": {
+    "passed": false,
+    "errors": [
+      "Frame count differs: donor 1664, candidate 1483"
+    ],
+    "frames": 1483,
+    "reference_frames": 1664,
+    "candidate_frames": 1483,
+    "maximum_pts_error_seconds": "0",
+    "reference_start_pts": "0",
+    "candidate_start_pts": "0",
+    "reference_end_pts": "1483/30",
+    "candidate_end_pts": "1483/30",
+    "same_size": true
+  },
+  "boundary_probes": [
+    {
+      "source_frame": 1048,
+      "archive_frame": 1048,
+      "thumbnail_rgb_mae": 1.9823971193415637
+    },
+    {
+      "source_frame": 1230,
+      "archive_frame": 1049,
+      "thumbnail_rgb_mae": 1.0
+    },
+    {
+      "source_frame": 1231,
+      "archive_frame": 1050,
+      "thumbnail_rgb_mae": 1.0481893004115226
+    },
+    {
+      "source_frame": 1291,
+      "archive_frame": 1110,
+      "thumbnail_rgb_mae": 1.8193930041152264
+    },
+    {
+      "source_frame": 1049,
+      "archive_frame": 1049,
+      "thumbnail_rgb_mae": 129.22379629629629
+    }
+  ],
+  "interval": [
+    1049,
+    1230
+  ],
+  "frame_deficit": 181
+}

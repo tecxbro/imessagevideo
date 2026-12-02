@@ -1,0 +1,153 @@
+{
+  "reference_sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f",
+  "scope": "visual-excerpt",
+  "audio": "visual-only",
+  "actors": [
+    {
+      "id": "empty outline",
+      "rgb_min": [
+        0,
+        0,
+        0
+      ],
+      "rgb_max": [
+        128,
+        128,
+        128
+      ],
+      "roi": [
+        9,
+        5,
+        72,
+        74
+      ],
+      "frames": [
+        632,
+        642
+      ],
+      "source_present_at": [
+        632
+      ],
+      "min_pixels": 5,
+      "source_absent_at": [
+        633
+      ],
+      "max_roi_mae": 13.74
+    },
+    {
+      "id": "blue disk",
+      "rgb_min": [
+        0,
+        0,
+        170
+      ],
+      "rgb_max": [
+        100,
+        210,
+        255
+      ],
+      "roi": [
+        9,
+        5,
+        72,
+        74
+      ],
+      "frames": [
+        632,
+        642
+      ],
+      "source_present_at": [
+        633
+      ],
+      "min_pixels": 200,
+      "source_absent_at": [
+        632
+      ],
+      "max_roi_mae": 22.782
+    },
+    {
+      "id": "white check ink",
+      "rgb_min": [
+        215,
+        224,
+        230
+      ],
+      "rgb_max": [
+        255,
+        255,
+        255
+      ],
+      "roi": [
+        32,
+        30,
+        27,
+        25
+      ],
+      "frames": [
+        633,
+        642
+      ],
+      "source_present_at": [
+        633
+      ],
+      "min_pixels": 15,
+      "max_roi_mae": 47.643
+    },
+    {
+      "id": "blue interior swatch",
+      "rgb_min": [
+        0,
+        110,
+        220
+      ],
+      "rgb_max": [
+        40,
+        170,
+        255
+      ],
+      "roi": [
+        38,
+        21,
+        8,
+        5
+      ],
+      "frames": [
+        633,
+        642
+      ],
+      "source_present_at": [
+        633
+      ],
+      "min_pixels": 20,
+      "max_roi_mae": 3
+    },
+    {
+      "id": "fixed sheet surface",
+      "rgb_min": [
+        247,
+        247,
+        247
+      ],
+      "rgb_max": [
+        255,
+        255,
+        255
+      ],
+      "roi": [
+        2,
+        2,
+        10,
+        10
+      ],
+      "frames": [
+        632,
+        642
+      ],
+      "source_present_at": [
+        632
+      ],
+      "min_pixels": 90,
+      "max_roi_mae": 2
+    }
+  ]
+}

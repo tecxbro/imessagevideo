@@ -18,10 +18,10 @@ def run_media(args, report):
 
 
 def render(options, movie, mode):
-    allowed={"--from","--to","--composition","--transfer","--native","--props","--project"}
+    allowed={"--from","--to","--composition","--transfer","--native","--props","--project","--candidate-project"}
     if any(str(t).startswith("--") and t not in allowed for t in options):
         raise ValueError("Unsupported render argument")
-    if mode=="film" and "--project" not in options:
+    if mode=="film" and ("--project" not in options or "--candidate-project" in options):
         raise ValueError("Film release requires an approved-entry project")
     subprocess.run(["node","renderer/render.mjs",*options,"--out",str(movie)],cwd=ROOT,check=True)
     trace=load(Path(str(movie)+".trace.json"))
@@ -65,6 +65,8 @@ def gate(path):
         changed=render(spec["edit_render"],transfer,mode)
         checked(trace["revision"]==changed["revision"] or mode=="film","Changed implementation in transfer")
         if mode=="entry":
+            if "--candidate-project" in spec["render"]:
+                checked(trace.get("candidateRevision")==card["revision"]==changed.get("candidateRevision"),"Staged revision mismatch")
             checked(trace.get("implementation",{}).get(entry["implementation"])==sha(local(entry["implementation"])),
                     "Candidate module absent from actual render trace")
         card.update(candidate_sha256=sha(replay),transfer_sha256=sha(transfer),reference_sha256=sha(reference),
@@ -77,12 +79,29 @@ def gate(path):
             checked(window==entry["donor"]["frames"],"Window differs from entry")
             opts=["--reference-start",window[0],"--length",window[1]-window[0]]
         if mode=="film":
+            if route in ("recreate","edit"):
+                checked(load(ledger).get("audio")=="exact","Film needs a complete audio check")
             checked(trace.get("mode")=="approved" and changed.get("mode")=="approved","Unapproved project trace")
+        if mode=="entry" and entry.get("donor",{}).get("crop"):
+            # An isolated component is judged at native pixel scale within an independently specified crop.
+            # Preserve the original source clock. Never rescale a crop to help a candidate pass.
+            box=entry["donor"]["crop"]
+            checked(len(box)==4 and all(type(x) is int and x>=0 for x in box) and min(box[2:])>0,"Invalid ROI")
+            original=reference
+            reference=folder/"reference-crop.mp4"
+            x,y,w,h=box
+            subprocess.run(["ffmpeg","-v","error","-i",str(original),"-vf",f"crop={w}:{h}:{x}:{y}",
+                            "-an","-c:v","libx264","-qp","0","-fps_mode","passthrough",str(reference)],check=True)
+            content=load(ledger)
+            checked(content["reference_sha256"]==sha(original),"Crop ledger must be bound to the original")
+            content["reference_sha256"]=sha(reference)
+            ledger=folder/"crop-ledger.json"
+            atomic(ledger,encoded(content))
         if route=="direct":
             from .timeline import direct_check
             report=direct_check(spec,trace,replay)
             atomic(folder/"replay.json",encoded(report))
-        elif route=="edit":
+        elif route=="edit" or (route=="recreate" and spec.get("changes")):
             report=run_media(["transfer",reference,replay,"--ledger",ledger],folder/"replay.json")
         else:
             report=run_media(["compare",reference,replay,"--ledger",ledger,*opts],folder/"replay.json")
@@ -91,6 +110,14 @@ def gate(path):
         edit_ledger=load(local(spec["edit_ledger"]))
         # Scope/witnesses are supplied before rendering. Bind their baseline to the exact new encoding.
         edit_ledger["reference_sha256"]=sha(replay)
+        for edit in edit_ledger.get("edits",[]):
+            witness=edit.get("witness",{})
+            if witness.get("kind")=="reference-crop":
+                original=(local(spec["edit_ledger"]).parent/witness["path"]).resolve()
+                original.relative_to(ROOT)
+                dest=folder/("target-"+sha(original)+".png")
+                atomic(dest,original.read_bytes())
+                witness["path"]=dest.name
         atomic(folder/"edit-ledger.json",encoded(edit_ledger))
         report=run_media(["transfer",replay,transfer,"--ledger",folder/"edit-ledger.json"],folder/"transfer.json")
         card["gates"]["transfer"]=report["passed"]

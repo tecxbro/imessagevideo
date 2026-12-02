@@ -1,0 +1,17 @@
+{
+  "name": "imessage-video-renderer",
+  "private": true,
+  "type": "module",
+  "scripts": {"render": "node render.mjs", "prepare-components": "python3 ../patches/prepare.py"},
+  "dependencies": {
+    "remotion": "4.0.541",
+    "@remotion/bundler": "4.0.541",
+    "@remotion/renderer": "4.0.541",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "clsx": "2.1.1",
+    "tailwind-merge": "3.6.0",
+    "@tailwindcss/cli": "4.1.17",
+    "tailwindcss": "4.1.17"
+  }
+}

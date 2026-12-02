@@ -1,0 +1,8 @@
+{
+  "upstream":"theswerd/imessage-ui@1f132909792ff540501385f91d37ef20629c55b7",
+  "patches":[
+    {"patch":"01-composer.patch","path":"registry/imessage/ios-composer.tsx","variant":"daniel-tian","reason":"Centered empty donor placeholder; typed and native configurations retain upstream layout.","donor":"02-danieltian","frame":90,"target":"Ink center normalized between plus and mic = 0.541","fixture":"PatchFixtures"},
+    {"patch":"02-tapback.patch","path":"registry/imessage/tapback.tsx","variant":"linq-cash","reason":"Horizontal detached-dot offset differs after matching main diameter. Preserve the native offsets and mirror the donor variant on opposite anchors.","donor":"05-linq","frame":748,"target":"Detached dot approximately 46 px from main center horizontally and vertically at a 67 px main diameter","fixture":"PatchFixtures"},
+    {"patch":"03-keyboard.patch","path":"registry/imessage/ios-software-keyboard.tsx","variant":"poke-light","reason":"Editable key and suggestion rows for the keyboard-visible donor; upstream hardware-keyboard composer still supported.","donor":"04-poke","frame":742,"target":"Visible upper keyboard at source scale. Lower key rows require a separate full keyboard capture.","fixture":"PatchFixtures"}
+  ]
+}

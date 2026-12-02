@@ -1,0 +1,64 @@
+{
+  "observations": [
+    {
+      "frame": 5,
+      "label": "Version-1",
+      "observation": "Native-size opening crop: panel position and artwork broadly match, but the heading is heavier and unchecked circles have thick gray outlines instead of thin dark strokes. The edit retains these defects."
+    },
+    {
+      "frame": 5,
+      "label": "Version-1",
+      "observation": "Transfer correctly displays Little Kyoto Noodle House with Darbar’s artwork; the longer name fits without clipping."
+    },
+    {
+      "frame": 59,
+      "label": "Version-1",
+      "observation": "Base correctly selects Zareen’s; edit correctly selects the first row and clears Zareen’s. Both expose a large background message fragment and outlined completion badge left of the panel, where the reference shows uninterrupted gray scrim."
+    },
+    {
+      "frame": 90,
+      "label": "Version-1",
+      "observation": "Base and edit place the dismissing panel near the reference position, but the background completion badge and caption sit farther left, and the caption is narrower. The message bubble contour also differs."
+    },
+    {
+      "frame": 100,
+      "label": "Version-1",
+      "observation": "Both exports finish dismissal and remain silent. All have 101 frames at 1440×1080 and 29.97 fps, but the final bubble shape and caption typography remain divergent. No editable project is supplied to verify structural editability."
+    },
+    {
+      "frame": 5,
+      "label": "Version-2",
+      "observation": "Base and edit move the section label approximately 16 pixels upward within its band. Metadata is thinner with wider separator spacing; unchecked circles are thicker and lighter than the reference."
+    },
+    {
+      "frame": 5,
+      "label": "Version-2",
+      "observation": "Transfer correctly renames the first restaurant and substitutes Darbar’s artwork without clipping. Panel placement broadly matches, but the header band, shadow and typography remain visibly different."
+    },
+    {
+      "frame": 59,
+      "label": "Version-2",
+      "observation": "Base selects the third restaurant; edit selects the first and clears the third as requested. Both use a less saturated blue selection disc and a larger checkmark than the reference. A background bubble sliver intrudes at the panel’s lower-left edge."
+    },
+    {
+      "frame": 90,
+      "label": "Version-2",
+      "observation": "Base and edit reach approximately the reference dismissal position, but the completion badge is shifted right and narrower. The section label remains too high, and the background bubble has a different tail and contour."
+    },
+    {
+      "frame": 100,
+      "label": "Version-2",
+      "observation": "Both exports finish dismissal with matching frame count, delivery dimensions and silence. The final completion cue is darker and differently drawn, and caption typography differs. No editable project is supplied to verify structural editability."
+    }
+  ],
+  "verdicts": [
+    {
+      "label": "Version-1",
+      "pass": false
+    },
+    {
+      "label": "Version-2",
+      "pass": false
+    }
+  ]
+}

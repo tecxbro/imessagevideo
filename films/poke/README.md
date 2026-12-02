@@ -1,0 +1,5 @@
+# Poke restaurant sheet candidate
+
+The film coordinates are delivery pixels, 1440 × 1080, with origin at the top left. The sheet experiment covers donor frames [574,675). The row motion covers [625,646). `content.json` contains editable text, map caption and four list items. `transfer.json` selects a different row and supplies its replacement name and photo. `RestaurantSheet.tsx` draws the sheet, renders Swerdlow's native message bubble, and flips selection independently of the measured translation at donor frame 633.
+
+`measure-sheet.py` verifies the donor digest and regenerates `sheet-track.json` and the bounded photo/map crops using OpenCV. The map crop contains the source's map lettering. Captions, conversation, row names, prices/distances, heading, controls and circles are editable. `compare-sheet.py path/to/render.mp4` saves an all-frame error summary including the worst of 48 grid cells per frame. The full experiment is a staging candidate. It lacks the rest of the Poke film. The experiment uses silent rendering for the visual comparison.

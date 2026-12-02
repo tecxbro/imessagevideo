@@ -1,0 +1,33 @@
+{
+  "brief": "Compare the complete restaurant sheet: type, scrim, artwork, panel path, opening, dismissal. Transfer renames first to Little Kyoto Noodle House, replaces art with the last restaurant's, selects first instead of third on local frame 59. Silent UI excerpt.",
+  "candidates": [
+    {
+      "candidate_sha256": "c3d1ce3d890f8e442d3a9399d248eec42fa3d1148c5a39287218ca08c7ec11ce",
+      "label": "Version-1",
+      "passed": false,
+      "transfer_sha256": "9ad539911b86f6ec6db259f98784d944b73aea4fea769f1bb3d831d62b53793a"
+    },
+    {
+      "candidate_sha256": "5521cee65075415e0a641f881720c154cb4d0e63688c107b9de929ad122c46c3",
+      "label": "Version-2",
+      "passed": false,
+      "transfer_sha256": "bf83ae6e5e3b4edc6e6ebe9c8d603f2668ea2d1e3d31a6089050b5ecd125a46d"
+    }
+  ],
+  "frames": [
+    0,
+    5,
+    26,
+    51,
+    58,
+    59,
+    87,
+    89,
+    90,
+    100
+  ],
+  "kind": "blind",
+  "reference_sha256": "187598ffc411cd8d9f4e58910d0a58ab01b79989f537ac818d30ef84797db3e8",
+  "schema": 1,
+  "verdict_sha256": "fc019994ee5c7757dd1b30f9229978f51c8e4f86fc41edeebf0e798917e0bc06"
+}

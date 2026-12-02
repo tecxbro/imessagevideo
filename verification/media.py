@@ -108,17 +108,25 @@ def drift(args):
     files = {"donor": args.reference, "react": args.candidate, "paper": args.paper}
     report["paper_sha256"] = digest(args.paper)
     from hashlib import sha256
-    from PIL import Image
-    profiles = {}
+    from io import BytesIO
+    from PIL import Image, ImageCms
+    profiles, images = {}, {}
+    target = ImageCms.createProfile("sRGB")
     for key,path in files.items():
         with Image.open(path) as image:
+            rgba = image.convert("RGBA")
             icc = image.info.get("icc_profile",b"")
             profiles[key] = {"icc_sha256":sha256(icc).hexdigest() if icc else None,
                              "gamma":image.info.get("gamma"),"srgb_intent":image.info.get("srgb")}
-    report["color_profiles"] = profiles
-    if any(p != profiles["donor"] for p in profiles.values()):
-        report["failures"].append("Different color profiles: convert all three through the same color-managed export")
-    images = {k: read_image(v) for k,v in files.items()}
+            if icc:
+                rgb = ImageCms.profileToProfile(rgba.convert("RGB"),ImageCms.getOpenProfile(BytesIO(icc)),target)
+                rgb.putalpha(rgba.getchannel("A"))
+                rgba = rgb
+            elif abs(image.info.get("gamma",.45455)-.45455)>.001:
+                raise ValueError("Non-sRGB PNG transfer requires an embedded profile")
+            images[key] = np.asarray(rgba)
+    report["input_color_profiles"] = profiles
+    report["comparison_color_space"] = "sRGB; untagged RGB input interpreted as sRGB"
     if len({im.shape for im in images.values()}) != 1:
         raise ValueError("Paper, React and reference must share delivery dimensions")
     report["pairs"] = []

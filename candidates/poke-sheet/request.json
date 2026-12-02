@@ -1,0 +1,135 @@
+{
+  "route": "learn",
+  "entry": {
+    "id": "restaurant-choices-sheet",
+    "kind": "component",
+    "family": "restaurant-choice-sheet",
+    "description": "Show four restaurant choices over a conversation, with a photo, distance and selectable circle on each row.",
+    "use": "Present a readable vertical list when someone needs to choose one place.",
+    "avoid": "Horizontal browsing, reacting to payments, or replacing a single bubble.",
+    "tags": [
+      "restaurant list",
+      "sheet",
+      "single choice",
+      "light",
+      "phone viewport"
+    ],
+    "donor": {
+      "path": "donors/04-poke/source.mp4",
+      "sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f",
+      "frames": [
+        574,
+        675
+      ],
+      "clock": "30000/1001"
+    },
+    "states": [
+      "empty-at-625",
+      "selected-at-633"
+    ],
+    "implementation": "films/poke/RestaurantSheet.tsx",
+    "dependencies": [
+      "films/poke/content.json",
+      "films/poke/transfer.json",
+      "films/poke/sheet-track.json",
+      "films/poke/art/darbar.png",
+      "films/poke/art/ettan.png",
+      "films/poke/art/khazana.png",
+      "films/poke/art/map.png",
+      "films/poke/art/zareens.png",
+      "evidence/paper/states/frame-625.png",
+      "evidence/paper/states/frame-633.png",
+      "candidates/poke-sheet/replay.json",
+      "candidates/poke-sheet/transfer.json",
+      "candidates/poke-sheet/drift-625.json",
+      "candidates/poke-sheet/drift-633.json",
+      "candidates/poke-sheet/target-photo.png",
+      "candidates/poke-sheet/target-empty.png"
+    ],
+    "thumbnail": "candidates/poke-sheet/thumbnail.png",
+    "clip": "candidates/poke-sheet/donor-clip.mp4",
+    "filmstrip": "candidates/poke-sheet/filmstrip.png",
+    "paper": {
+      "file": "01M8V7BPY2E2KR3P99E31SJ0CC",
+      "page": "p-1-0",
+      "artboard": "5H-0",
+      "export": "evidence/paper/states/frame-633.png",
+      "variants": {
+        "empty-at-625": "4P-0",
+        "selected-at-633": "5H-0"
+      }
+    },
+    "guide": "candidates/poke-sheet/guide.md",
+    "device": "Unknown donor device and OS; 1440\u00d71080 delivery",
+    "theme": "light",
+    "actors": [
+      "sheet surface",
+      "sheet content",
+      "four row choices",
+      "third row selection",
+      "scrim"
+    ],
+    "fixed": [
+      "panel left and right edges during the row settle, source [625,646)"
+    ]
+  },
+  "reference": "donors/04-poke/source.mp4",
+  "window": [
+    574,
+    675
+  ],
+  "render": [
+    "--from",
+    "574",
+    "--to",
+    "674"
+  ],
+  "edit_render": [
+    "--from",
+    "574",
+    "--to",
+    "674",
+    "--transfer"
+  ],
+  "ledger": "candidates/poke-sheet/replay.json",
+  "edit_ledger": "candidates/poke-sheet/transfer.json",
+  "drift": [
+    {
+      "state": "empty-at-625",
+      "reference": "candidates/poke-sheet/donor-625.png",
+      "paper": "evidence/paper/states/frame-625.png",
+      "ledger": "candidates/poke-sheet/drift-625.json",
+      "render": [
+        "--from",
+        "625",
+        "--to",
+        "625"
+      ]
+    },
+    {
+      "state": "selected-at-633",
+      "reference": "candidates/poke-sheet/donor-633.png",
+      "paper": "evidence/paper/states/frame-633.png",
+      "ledger": "candidates/poke-sheet/drift-633.json",
+      "render": [
+        "--from",
+        "633",
+        "--to",
+        "633"
+      ]
+    }
+  ],
+  "review_frames": [
+    0,
+    5,
+    26,
+    51,
+    58,
+    59,
+    71,
+    83,
+    90,
+    100
+  ],
+  "review_brief": "Compare the complete panel and its backdrop, scrim, text ink, photo crops, four circles, edges and shadow through opening, settling and dismissal. In the transfer the first item must read Little Kyoto Noodle House, show the fourth restaurant\u2019s photograph and receive the blue check; Zareen\u2019s clears. All other content, positions and timing must hold. The first item\u2019s full name can be read around local 26, the selected third ring switches on local 59 in the baseline, and the first ring is fully visible on local 83. Inspect intervening frames as needed."
+}

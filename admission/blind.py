@@ -62,8 +62,12 @@ def review(reference, pairs, brief, out, frames):
                    "--sandbox","read-only","--output-schema","schema.json","-o","verdict.json"]
         for img in images:
             command.extend(["-i",str(img)])
-        subprocess.run(command+[prompt],cwd=stage,check=True,timeout=1200,
-                       stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+        # Place the prompt on stdin; --image accepts multiple values and can absorb a positional prompt.
+        process=subprocess.run(command+["--","-"],cwd=stage,input=prompt,text=True,timeout=1200,
+                               stdout=subprocess.DEVNULL,stderr=subprocess.PIPE)
+        if process.returncode:
+            lines=[line for line in process.stderr.splitlines() if "mcp" not in line.lower()]
+            raise ValueError("Fresh reviewer did not return a verdict: "+" ".join(lines[-3:])[:600])
         raw = json.loads((stage/"verdict.json").read_text())
         observations = raw["observations"]
         verdicts = {v["label"]:v["pass"] for v in raw["verdicts"]}

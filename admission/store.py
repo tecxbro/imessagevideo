@@ -158,7 +158,18 @@ def library_page(records):
 
 
 def promote(entry, expected, card, snapshot):
-    """Publish only the content digest actually reviewed. Caller holds the gate evidence."""
+    """Publish only the measured media and revision recorded by the gate runner."""
+    proof = local(card)
+    proof.relative_to(ROOT/"evidence/runs")
+    result = load(proof)
+    required = ("replay","transfer","blind","drift")
+    if result.get("id") != entry["id"] or result.get("revision") != snapshot or result.get("status") != "passed":
+        raise ValueError("Review card does not approve this content revision")
+    if any(result.get("gates",{}).get(k) is not True for k in required):
+        raise ValueError("Missing mandatory gate")
+    for media,field in (("replay.mp4","candidate_sha256"),("transfer.mp4","transfer_sha256")):
+        if sha(proof.parent/media)!=result.get(field):
+            raise ValueError("Reviewed output no longer matches the gate card")
     with locked():
         current = entries()
         key = entry["id"]
@@ -188,5 +199,17 @@ def promote(entry, expected, card, snapshot):
         summary.update(revision=rev,donor=entry["donor"],artifacts={
             **{k:rel+entry[k] for k in ("thumbnail","filmstrip","clip","guide","implementation")},
             "paper":rel+entry["paper"]["export"],"card":card})
-        build_edition([x for x in current if x["id"] != key]+[summary])
+        proposed = [x for x in current if x["id"] != key]+[summary]
+        if entry["kind"] == "motion":
+            import sys
+            sys.path.insert(0,str(ROOT/"verification"))
+            from retrieval import evaluate
+            from .retrieve import Encoder, search
+            cases = load(ROOT/"verification/retrieval-held-out.json")["cases"]
+            model = Encoder()
+            test = evaluate(cases,proposed,lambda brief:search(brief,encoder=model,records=proposed))
+            atomic(proof.parent/"retrieval.json",encoded(test))
+            if not test["stage_passed"]:
+                raise ValueError("Held-out retrieval failed for proposed edition")
+        build_edition(proposed)
         return summary
