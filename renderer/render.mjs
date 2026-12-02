@@ -11,7 +11,7 @@ const src=path.dirname(fileURLToPath(import.meta.url));
 const root=path.dirname(src);
 const {values} = parseArgs({options:{
   from:{type:'string'},to:{type:'string'},out:{type:'string'},transfer:{type:'boolean'},
-  project:{type:'string'},'candidate-project':{type:'string'},composition:{type:'string'}, native:{type:'boolean'}, props:{type:'string'},
+  precision:{type:'boolean'},project:{type:'string'},'candidate-project':{type:'string'},composition:{type:'string'}, native:{type:'boolean'}, props:{type:'string'},
 }});
 if(!values.out) throw Error('Supply --out PATH (.mp4 or .png).');
 const cache=path.join(src,'.cache');
@@ -63,7 +63,7 @@ const opts={serveUrl,inputProps,browserExecutable,logLevel:'error',onBrowserLog:
 const composition=await selectComposition({...opts,id});
 fs.mkdirSync(path.dirname(out),{recursive:true});
 if(still) await renderStill({...opts,composition,output:out,frame:approved?first:0,imageFormat:'png'});
-else await renderMedia({...opts,composition,codec:'h264',crf:12,pixelFormat:'yuv420p',frameRange:approved?[first,last]:[0,last-first],outputLocation:out,concurrency:3,muted:originalMix || !approved?.project.audio});
+else await renderMedia({...opts,composition,codec:'h264',crf:values.precision?1:12,imageFormat:values.precision?'png':'jpeg',pixelFormat:'yuv420p',frameRange:approved?[first,last]:[0,last-first],outputLocation:out,concurrency:3,muted:originalMix || !approved?.project.audio});
 if(originalMix && !still) {
   const mux=path.join(session,'mux.mp4');
   execFileSync('ffmpeg',['-v','error','-y','-i',out,'-i',path.join(approved.publicDir,approved.project.audio),'-map','0:v:0','-map','1:a:0','-c','copy','-movflags','+faststart',mux]);
@@ -80,6 +80,6 @@ if(approved) for(const actor of approved.intervals) {
   for(let f=Math.max(first,actor.range[0]);f<Math.min(last+1,actor.range[1]);f++)
     if(!visited.get(actor.actor+'@'+actor.revision)?.has(f)) throw Error(`Missing rendered actor ${actor.actor} on frame ${f}`);
 }
-fs.writeFileSync(out+'.trace.json',JSON.stringify({mode:approved&&!approved.candidate?'approved':'candidate',candidateRevision:approved?.candidate?.revision,inputPropsSha256:hash(JSON.stringify(inputProps)),
+fs.writeFileSync(out+'.trace.json',JSON.stringify({mode:approved&&!approved.candidate?'approved':'candidate',candidateRevision:approved?.candidate?.revision,precision:!!values.precision,inputPropsSha256:hash(JSON.stringify(inputProps)),
   entries:approved?.intervals,approvedManifest:approved?.indexSha256,executed,composition:id,revision,implementation:digests,frameRange:[first,last+1],clock:approved?approved.project.clock:id==='PokeRestaurantSheet'?'30000/1001':'30/1',inputProps,renderer:'remotion@4.0.541',mediaSha256:sha(out),audio:approved?.project.audio??'silent'},null,2)+'\n');
 console.log(JSON.stringify({file:out,revision,sha256:sha(out)}));

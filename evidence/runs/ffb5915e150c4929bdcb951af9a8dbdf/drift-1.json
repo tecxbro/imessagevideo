@@ -1,0 +1,348 @@
+{
+  "schema": 1,
+  "kind": "drift",
+  "passed": true,
+  "failures": [],
+  "reference_sha256": "079f2f8ce6091d591b02c9fe169886920ae8141c953205732b6f82e6f3289b1a",
+  "candidate_sha256": "6b0083d5e605b6b5345d27469e98a8acd39d06b5f0d6e284113518f199fa88d3",
+  "ledger_sha256": "4f75bb770aaf052e2e823d646a895473e079ce952ef4ba83b8ded96c96824c44",
+  "paper_sha256": "462dbc91b82c7b131a8acfb5740e106817e0a4deaa4deb097d10e19a3e72f61a",
+  "input_color_profiles": {
+    "donor": {
+      "icc_sha256": null,
+      "gamma": null,
+      "srgb_intent": null
+    },
+    "react": {
+      "icc_sha256": null,
+      "gamma": null,
+      "srgb_intent": null
+    },
+    "paper": {
+      "icc_sha256": "c27bdc9d7c3d977bae03075ec2d09a276c13f11aa940e05d2a76206d8b4ada88",
+      "gamma": null,
+      "srgb_intent": null
+    }
+  },
+  "comparison_color_space": "sRGB; untagged RGB input interpreted as sRGB",
+  "pairs": [
+    {
+      "inputs": [
+        "donor",
+        "paper"
+      ],
+      "actors": [
+        {
+          "id": "blue disk",
+          "boxes": [
+            [
+              18,
+              14,
+              56,
+              57
+            ],
+            [
+              17,
+              14,
+              56,
+              56
+            ]
+          ],
+          "channel_mae": [
+            9.425487987987989,
+            4.746996996996997,
+            4.2118993993994,
+            0.0
+          ]
+        },
+        {
+          "id": "white check ink",
+          "boxes": [
+            [
+              36,
+              34,
+              20,
+              19
+            ],
+            [
+              35,
+              34,
+              20,
+              19
+            ]
+          ],
+          "channel_mae": [
+            15.023703703703703,
+            6.8207407407407405,
+            5.774814814814815,
+            0.0
+          ]
+        },
+        {
+          "id": "blue interior swatch",
+          "boxes": [
+            [
+              38,
+              21,
+              8,
+              5
+            ],
+            [
+              38,
+              21,
+              8,
+              5
+            ]
+          ],
+          "channel_mae": [
+            1.0,
+            0.0,
+            2.0,
+            0.0
+          ]
+        },
+        {
+          "id": "fixed sheet surface",
+          "boxes": [
+            [
+              2,
+              2,
+              10,
+              10
+            ],
+            [
+              2,
+              2,
+              10,
+              10
+            ]
+          ],
+          "channel_mae": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        5.936082230623819,
+        2.9898393194706996,
+        2.6553638941398865,
+        0.0
+      ]
+    },
+    {
+      "inputs": [
+        "donor",
+        "react"
+      ],
+      "actors": [
+        {
+          "id": "blue disk",
+          "boxes": [
+            [
+              18,
+              14,
+              56,
+              57
+            ],
+            [
+              17,
+              14,
+              56,
+              56
+            ]
+          ],
+          "channel_mae": [
+            9.221471471471471,
+            4.747747747747748,
+            4.213963963963964,
+            0.0
+          ]
+        },
+        {
+          "id": "white check ink",
+          "boxes": [
+            [
+              36,
+              34,
+              20,
+              19
+            ],
+            [
+              35,
+              34,
+              20,
+              19
+            ]
+          ],
+          "channel_mae": [
+            14.616296296296296,
+            6.8207407407407405,
+            5.7807407407407405,
+            0.0
+          ]
+        },
+        {
+          "id": "blue interior swatch",
+          "boxes": [
+            [
+              38,
+              21,
+              8,
+              5
+            ],
+            [
+              38,
+              21,
+              8,
+              5
+            ]
+          ],
+          "channel_mae": [
+            0.0,
+            0.0,
+            2.0,
+            0.0
+          ]
+        },
+        {
+          "id": "fixed sheet surface",
+          "boxes": [
+            [
+              2,
+              2,
+              10,
+              10
+            ],
+            [
+              2,
+              2,
+              10,
+              10
+            ]
+          ],
+          "channel_mae": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        5.80765595463138,
+        2.99031190926276,
+        2.656663516068053,
+        0.0
+      ]
+    },
+    {
+      "inputs": [
+        "paper",
+        "react"
+      ],
+      "actors": [
+        {
+          "id": "blue disk",
+          "boxes": [
+            [
+              17,
+              14,
+              56,
+              56
+            ],
+            [
+              17,
+              14,
+              56,
+              56
+            ]
+          ],
+          "channel_mae": [
+            1.0148273273273274,
+            0.025525525525525526,
+            0.030593093093093094,
+            0.0
+          ]
+        },
+        {
+          "id": "white check ink",
+          "boxes": [
+            [
+              35,
+              34,
+              20,
+              19
+            ],
+            [
+              35,
+              34,
+              20,
+              19
+            ]
+          ],
+          "channel_mae": [
+            1.882962962962963,
+            0.0,
+            0.056296296296296296,
+            0.0
+          ]
+        },
+        {
+          "id": "blue interior swatch",
+          "boxes": [
+            [
+              38,
+              21,
+              8,
+              5
+            ],
+            [
+              38,
+              21,
+              8,
+              5
+            ]
+          ],
+          "channel_mae": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "id": "fixed sheet surface",
+          "boxes": [
+            [
+              2,
+              2,
+              10,
+              10
+            ],
+            [
+              2,
+              2,
+              10,
+              10
+            ]
+          ],
+          "channel_mae": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        0.6388232514177694,
+        0.01606805293005671,
+        0.01925803402646503,
+        0.0
+      ]
+    }
+  ]
+}

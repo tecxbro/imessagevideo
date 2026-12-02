@@ -18,7 +18,7 @@ def run_media(args, report):
 
 
 def render(options, movie, mode):
-    allowed={"--from","--to","--composition","--transfer","--native","--props","--project","--candidate-project"}
+    allowed={"--from","--to","--composition","--transfer","--native","--props","--project","--candidate-project","--precision"}
     if any(str(t).startswith("--") and t not in allowed for t in options):
         raise ValueError("Unsupported render argument")
     if mode=="film" and ("--project" not in options or "--candidate-project" in options):
@@ -37,6 +37,15 @@ def checked(condition,message):
 
 def gate(path):
     spec=load(path)
+    # An identical ingestion retains the evidence that approved it. A changed gate request is a fresh attempt.
+    if spec.get("route","learn")=="learn" and spec.get("entry"):
+        approved=next((r for r in entries() if r["id"]==spec["entry"].get("id")),None)
+        if approved:
+            old_path=local(approved["artifacts"]["card"])
+            old_card=load(old_path)
+            if old_card["spec_sha256"]==sha(path) and approved["revision"]==revision(spec["entry"]):
+                if old_card["status"]=="passed" and all(old_card["gates"].values()):
+                    return old_path,True
     attempt=uuid.uuid4().hex
     folder=ROOT/"evidence/runs"/attempt
     folder.mkdir(parents=True)
@@ -149,7 +158,9 @@ def gate(path):
         card["gates"]["blind"]=verdict["candidates"][0]["passed"]
         if not card["gates"]["blind"]:issue("blind","Independent reviewer rejected the candidate")
     except (ValueError,KeyError,TypeError,OSError,subprocess.SubprocessError) as exc:
-        issue("execution",str(exc))
+        issue("execution",str(exc).replace(str(ROOT)+"/",""))
+    if mode=="entry" and "--candidate-project" not in spec.get("render",[]):
+        issue("publication","Experiment composition also needs replay as a staged library module through the approved project runtime")
     required=["replay","transfer","blind"]+(["drift"] if mode=="entry" else [])
     for key in required:card["gates"].setdefault(key,False)
     card["usage"]={"wall_seconds":round(time.monotonic()-started,3),"tokens":None}

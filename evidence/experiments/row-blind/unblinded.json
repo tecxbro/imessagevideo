@@ -1,0 +1,29 @@
+{
+  "brief": "Inspect the entire frame and the restaurant choice gesture. During baseline the third row settles and becomes selected at local frame 8. The edit selects the first row instead, changes its name to Little Kyoto Noodle House and swaps its photograph. The clipping of the first row should match the source camera. Judge only what the camera shows here. This is a silent visual experiment.",
+  "candidates": [
+    {
+      "candidate_sha256": "e79be74ca9fb62fcc96c166a5684989029d11019204f3c8265f35d91435c6d99",
+      "label": "Version-1",
+      "passed": false,
+      "transfer_sha256": "50a3977e1d23670624cb2028f7313921df73e464381b15ddcba7488ce73155ab"
+    },
+    {
+      "candidate_sha256": "22153c9eb520dabb6ecfc5a2aa7de906e6eb2184b4dbfafd8aec1525b5a64f8d",
+      "label": "Version-2",
+      "passed": false,
+      "transfer_sha256": "3bd4fb5b1feb54abef15b3fd964e189f64f8af2efdd054ef83a680b1c631ead9"
+    }
+  ],
+  "frames": [
+    0,
+    4,
+    7,
+    8,
+    12,
+    20
+  ],
+  "kind": "blind",
+  "reference_sha256": "7117d6f204846e873654456a529bace98d0e41dd59b8c0f3be945328d7f5f452",
+  "schema": 1,
+  "verdict_sha256": "ed1180aaed797c49d300a0b6f9f7dc32897c9b3d84b14eeff452f7b2beb27759"
+}

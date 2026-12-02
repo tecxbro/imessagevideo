@@ -1,0 +1,76 @@
+{
+  "audio": "visual-only",
+  "edits": [
+    {
+      "frames": [
+        0,
+        1
+      ],
+      "id": "starts selected",
+      "min_changed_fraction": 0.25,
+      "roi": [
+        11,
+        7,
+        70,
+        73
+      ],
+      "witness": {
+        "expected_sizes_xywh": [
+          18,
+          14,
+          56,
+          57
+        ],
+        "frame": 0,
+        "kind": "geometry",
+        "min_pixels": 200,
+        "rgb_max": [
+          100,
+          210,
+          255
+        ],
+        "rgb_min": [
+          0,
+          0,
+          170
+        ],
+        "roi": [
+          9,
+          5,
+          72,
+          74
+        ]
+      }
+    },
+    {
+      "frames": [
+        1,
+        10
+      ],
+      "id": "clears selection",
+      "min_changed_fraction": 0.25,
+      "roi": [
+        11,
+        7,
+        70,
+        73
+      ],
+      "witness": {
+        "frame": 9,
+        "kind": "reference-crop",
+        "max_mae": 17.056,
+        "path": "target-3168e5dd8c8f7aed1f47a5cf25479540cc18a63b94f30df1db80e32b470fba9d.png",
+        "roi": [
+          14,
+          11,
+          65,
+          65
+        ],
+        "sha256": "3168e5dd8c8f7aed1f47a5cf25479540cc18a63b94f30df1db80e32b470fba9d"
+      }
+    }
+  ],
+  "noise_floor": 10,
+  "outside_changed_fraction": 0.001,
+  "reference_sha256": "6c8cbf3f0f8fc80140fe30638968f80d7227d1dcde7c4ac5ea7797ffa5a4474d"
+}

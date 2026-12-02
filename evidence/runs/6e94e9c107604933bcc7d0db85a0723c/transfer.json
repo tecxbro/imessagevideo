@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "kind": "transfer",
+  "passed": false,
+  "failures": [
+    "new photograph: edited state witness mismatch",
+    "former selection cleared: edited state witness mismatch",
+    "Unexpected changes outside authorized regions"
+  ],
+  "reference_sha256": "1b8fe58687136ab308a1cb8ccf0096f0504a8090f0a8a5f90c9d49e1c4ca0d6c",
+  "candidate_sha256": "41e78271cca1617d768c1b7a27bf4f15f4ec163edc838aa5586591fe6af38b76",
+  "ledger_sha256": "65ea3d7c8722c2aa95d6b0672b735389f233018a8465ff949471d5f0c909e9a0",
+  "clock": {
+    "passed": true,
+    "errors": [],
+    "frames": 101,
+    "reference_frames": 101,
+    "candidate_frames": 101,
+    "maximum_pts_error_seconds": "0",
+    "reference_start_pts": "0",
+    "candidate_start_pts": "0",
+    "reference_end_pts": "101101/30000",
+    "candidate_end_pts": "101101/30000",
+    "same_size": true
+  },
+  "maximum_changed_fractions": {
+    "new photograph": 0.8645882687387473,
+    "new restaurant name": 0.21164021164021163,
+    "new selected row": 0.4849439775910364,
+    "former selection cleared": 0.43147502903600465
+  },
+  "expected_content_witnesses": {
+    "new photograph": {
+      "crop_sha256": "09cae07be7be17fbd9e4655d976f94f4effa22d8b26a4e5a5b1ff5aeac6a416f",
+      "baseline_mae": 55.08416666666667,
+      "edited_mae": 9.645933333333334
+    },
+    "new restaurant name": {
+      "baseline_text": "Ettan",
+      "edited_text": "Little Kyoto Noodle House",
+      "expected": "Little Kyoto Noodle House"
+    },
+    "former selection cleared": {
+      "crop_sha256": "fcd15129a45d78691473b2de7e5b3af869184deba60d54a12a2b312cbe3dedc6",
+      "baseline_mae": 56.412040418797176,
+      "edited_mae": 10.429875821767714
+    },
+    "new selected row": {
+      "before": null,
+      "after": [
+        1089,
+        54,
+        57,
+        57
+      ],
+      "expected": [
+        1089,
+        56,
+        56,
+        56
+      ]
+    }
+  },
+  "outside_peak_fraction": 0.0005193849688005118,
+  "outside_violations": {
+    "outside edit mask": {
+      "count": 15,
+      "first": 11,
+      "last": 89
+    }
+  },
+  "audio": {
+    "mode": "visual-only",
+    "checked": false
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "observations": [
+    {
+      "frame": 5,
+      "label": "Version-1",
+      "observation": "Full-size MP4 inspection: baseline and edit match the opening panel’s approximate position, but replace the reference’s thin dark rings with thicker gray outlines. Panel edges and header dividers are harder, and the surrounding shadow differs."
+    },
+    {
+      "frame": 26,
+      "label": "Version-1",
+      "observation": "The edit correctly displays the full name Little Kyoto Noodle House and the fourth restaurant’s photograph in the first slot. Both exports retain divergent ring strokes and subtly different text spacing and header boundaries."
+    },
+    {
+      "frame": 58,
+      "label": "Version-1",
+      "observation": "Both exports expose a large message-bubble fragment and outlined check badge left of the panel, around x118–250, y423–695. The reference has an uninterrupted gray backdrop there. The completion cue is visible before selection."
+    },
+    {
+      "frame": 59,
+      "label": "Version-1",
+      "observation": "Selection timing matches: baseline Zareen’s switches blue between frames 58 and 59; the edit switches the first ring blue and leaves Zareen’s empty. Both retain the incorrect exposed backdrop cues."
+    },
+    {
+      "frame": 83,
+      "label": "Version-1",
+      "observation": "The edit’s fully visible first ring correctly contains the blue check, with Zareen’s cleared. Photo substitution and full name persist. Baseline and edit still fail backdrop fidelity and unselected-circle stroke fidelity across the four rows."
+    },
+    {
+      "frame": 90,
+      "label": "Version-1",
+      "observation": "During dismissal, both exports place the background check badge farther left than the reference and render the adjacent prompt noticeably narrower. Panel position is close, but backdrop geometry, text ink, and shadow do not hold."
+    },
+    {
+      "frame": 100,
+      "label": "Version-1",
+      "observation": "Both exports finish with a narrower message bubble and shorter prompt text than the reference. The reference’s faint panel edge remains at the bottom; the exports omit it. Correct transfer content does not resolve these shared fidelity failures."
+    }
+  ],
+  "verdicts": [
+    {
+      "label": "Version-1",
+      "pass": false
+    }
+  ]
+}

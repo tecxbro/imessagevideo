@@ -1,0 +1,31 @@
+{
+  "attempt": "bad2b2fa94394c8f85ee801e19e058d2",
+  "candidate_sha256": "6c8cbf3f0f8fc80140fe30638968f80d7227d1dcde7c4ac5ea7797ffa5a4474d",
+  "gates": {
+    "blind": false,
+    "drift": true,
+    "replay": true,
+    "transfer": true
+  },
+  "id": "restaurant-selection-control",
+  "issues": [
+    {
+      "cause": "Independent reviewer rejected the candidate",
+      "entry": "restaurant-selection-control",
+      "property": "blind",
+      "route": "learn"
+    }
+  ],
+  "reference_sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f",
+  "renderer_revision": "f16ceac89ffc75b66760d0cecfdbbf682bcf5bea017cad1dee95d98455b3de9e",
+  "revision": "c3aa03810845313799b8d8fd0618ca8551e3c4bb568b1b401febb7de964ab588",
+  "route": "learn",
+  "run": "control-mcp-contour-and-precision",
+  "spec_sha256": "ef9b2c70161f6c741908ca8419fe629b49911b46c53ff359017ff534b34b0aba",
+  "status": "rejected",
+  "transfer_sha256": "ba19fbdb6420bc5a51cd2f15966653eb69f74bc3a5fa6572d495ceefde2ce5af",
+  "usage": {
+    "tokens": null,
+    "wall_seconds": 179.029
+  }
+}

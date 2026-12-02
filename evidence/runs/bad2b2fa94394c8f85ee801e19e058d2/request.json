@@ -1,0 +1,140 @@
+{
+  "drift": [
+    {
+      "ledger": "candidates/selection-control/empty-drift.json",
+      "paper": "candidates/selection-control/empty-paper.png",
+      "reference": "candidates/selection-control/empty-donor.png",
+      "render": [
+        "--candidate-project",
+        "candidates/selection-control/precision/baseline.json",
+        "--from",
+        "0",
+        "--to",
+        "0",
+        "--precision"
+      ],
+      "state": "empty"
+    },
+    {
+      "ledger": "candidates/selection-control/selected-drift.json",
+      "paper": "candidates/selection-control/precision/selected-paper.png",
+      "reference": "candidates/selection-control/selected-donor.png",
+      "render": [
+        "--candidate-project",
+        "candidates/selection-control/precision/baseline.json",
+        "--from",
+        "1",
+        "--to",
+        "1",
+        "--precision"
+      ],
+      "state": "selected"
+    }
+  ],
+  "edit_ledger": "candidates/selection-control/edit-ledger.json",
+  "edit_render": [
+    "--candidate-project",
+    "candidates/selection-control/precision/transfer.json",
+    "--precision"
+  ],
+  "entry": {
+    "actors": [
+      "empty elliptical outline",
+      "blue disk",
+      "white check glyph"
+    ],
+    "avoid": "Message delivery checks, Tapbacks, multiselect toggles, or row movement.",
+    "clip": "candidates/selection-control/donor-clip.mp4",
+    "dependencies": [
+      "candidates/selection-control/empty-paper.png",
+      "candidates/selection-control/precision/selected-paper.png",
+      "candidates/selection-control/empty-donor.png",
+      "candidates/selection-control/selected-donor.png",
+      "candidates/selection-control/empty-drift.json",
+      "candidates/selection-control/selected-drift.json",
+      "candidates/selection-control/replay-ledger.json",
+      "candidates/selection-control/edit-ledger.json",
+      "candidates/selection-control/transfer-empty-target.png",
+      "candidates/selection-control/precision/baseline.json",
+      "candidates/selection-control/precision/transfer.json",
+      "evidence/paper/selection-control/fixture.json",
+      "evidence/paper/selection-control/empty.jsx",
+      "candidates/selection-control/precision/selected.jsx",
+      "evidence/paper/selection-control/empty-srgb.png",
+      "candidates/selection-control/precision/selected-master.png"
+    ],
+    "description": "An empty circle or a blue disk with a white check indicates which restaurant is selected.",
+    "device": "Unidentified donor phone/OS, 1440×1080 delivery, measured at native pixels",
+    "donor": {
+      "clock": "30000/1001",
+      "crop": [
+        1072,
+        462,
+        92,
+        92
+      ],
+      "frames": [
+        632,
+        642
+      ],
+      "path": "donors/04-poke/source.mp4",
+      "sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f"
+    },
+    "family": "single-choice-control",
+    "filmstrip": "candidates/selection-control/filmstrip.png",
+    "fixed": [
+      "sheet surface",
+      "control origin"
+    ],
+    "guide": "candidates/selection-control/guide.md",
+    "id": "restaurant-selection-control",
+    "implementation": "candidates/selection-control/precision/Control.tsx",
+    "kind": "component",
+    "paper": {
+      "artboard": "86-0",
+      "export": "candidates/selection-control/precision/selected-paper.png",
+      "file": "01M8V7BPY2E2KR3P99E31SJ0CC",
+      "page": "p-1-0",
+      "variants": {
+        "empty": "7D-0",
+        "selected": "86-0"
+      }
+    },
+    "states": [
+      "empty",
+      "selected"
+    ],
+    "tags": [
+      "single choice",
+      "restaurant",
+      "row",
+      "empty circle",
+      "selected check",
+      "light"
+    ],
+    "theme": "light",
+    "thumbnail": "candidates/selection-control/selected-donor.png",
+    "use": "Mark a single choice inside a vertical picker. The parent supplies the position and state."
+  },
+  "ledger": "candidates/selection-control/replay-ledger.json",
+  "reference": "donors/04-poke/source.mp4",
+  "render": [
+    "--candidate-project",
+    "candidates/selection-control/precision/baseline.json",
+    "--precision"
+  ],
+  "review_brief": "At native 92×92 size compare the empty outline and the selected blue disk with its white check. Inspect the shape of each stroke, tip, join, color and surrounding pixels. The baseline is empty on local zero and selected from local one. The transfer begins selected and switches to empty on local one. Neither the control position nor the sheet backing may move. Include direct playback and inspect every transition.",
+  "review_frames": [
+    0,
+    1,
+    2,
+    5,
+    9
+  ],
+  "route": "learn",
+  "run": "control-mcp-contour-and-precision",
+  "window": [
+    632,
+    642
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "acceptance": [
+    "replay both cited cases",
+    "pass an independently held-out case",
+    "re-run previous approved cases"
+  ],
+  "cause": "Independent reviewer rejected the candidate",
+  "change_target": "skill/imessage-video/routes/learn.md",
+  "entry": "restaurant-selection-control",
+  "evidence": [
+    {
+      "card": "evidence/runs/bad2b2fa94394c8f85ee801e19e058d2/card.json",
+      "cost": {
+        "tokens": null,
+        "wall_seconds": 179.029
+      },
+      "first_frame": null,
+      "run": "control-mcp-contour-and-precision"
+    },
+    {
+      "card": "evidence/runs/ffb5915e150c4929bdcb951af9a8dbdf/card.json",
+      "cost": {
+        "tokens": null,
+        "wall_seconds": 194.344
+      },
+      "first_frame": null,
+      "run": "ffb5915e150c4929bdcb951af9a8dbdf"
+    }
+  ],
+  "independent_runs": 2,
+  "property": "blind",
+  "proposed_change": "Before rendering restaurant-selection-control, add a source witness for blind that catches Independent reviewer rejected the candidate.",
+  "route": "learn",
+  "status": "proposed"
+}

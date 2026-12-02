@@ -1,0 +1,40 @@
+{
+  "observations": [
+    {
+      "frame": 0,
+      "label": "Version-1",
+      "observation": "Baseline correctly starts empty. The outline stays positioned consistently, but the backing is darker than the reference: sampled corner RGB 251/251/251 versus 253/253/253."
+    },
+    {
+      "frame": 1,
+      "label": "Version-1",
+      "observation": "Selection occurs on the correct frame, but fidelity fails. The check's lower join ends about one pixel higher, its rising stroke has different stepping, and its upper tip is narrower. The blue disk extends one pixel higher at the measured blue threshold and is flatter in color than the reference."
+    },
+    {
+      "frame": 9,
+      "label": "Version-1",
+      "observation": "All ten decoded frames inspected: baseline remains selected through frames 2–9 with no visible control or backing movement. The checkmark and surrounding edge-pixel differences persist."
+    },
+    {
+      "frame": 0,
+      "label": "Version-1",
+      "observation": "Transfer correctly begins selected but repeats the baseline's altered check geometry, disk contour, and darker backing; it also fails visual fidelity."
+    },
+    {
+      "frame": 1,
+      "label": "Version-1",
+      "observation": "Transfer correctly switches to empty on frame 1 and holds unchanged through frame 9. No positional jump is visible. Only rendered MP4/JPG files are supplied, so source editability cannot be verified."
+    },
+    {
+      "frame": 0,
+      "label": "Version-1",
+      "observation": "Native 92×92 MP4 frames and every adjacent transition were inspected. Direct playback was attempted but failed because SDL had no available display; playback verification remains incomplete."
+    }
+  ],
+  "verdicts": [
+    {
+      "label": "Version-1",
+      "pass": false
+    }
+  ]
+}

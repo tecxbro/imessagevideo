@@ -12,3 +12,5 @@ These are regression fixtures. Each JSON records one targeted actor; a complete 
 The founding empty index abstained on all fourteen held-out ordinary-language briefs. Positive retrieval still requires approved entries in the respective families. [Initial retrieval results](retrieval-initial.json)
 
 Reproduction and the file formats are in the [verification guide](../../verification/README.md).
+
+The archived Gallery film contains 1,483 of 1,664 frames. The before/after join probes support the omitted source interval [1049,1230). Reproduce with verification/gallery.py and the archived Remotion MP4. [Clock and join probes](06-gallery.json)

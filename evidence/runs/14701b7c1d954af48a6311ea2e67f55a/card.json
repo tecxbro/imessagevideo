@@ -1,0 +1,27 @@
+{
+  "attempt": "14701b7c1d954af48a6311ea2e67f55a",
+  "gates": {
+    "blind": false,
+    "drift": false,
+    "replay": false,
+    "transfer": false
+  },
+  "id": "restaurant-selection-control",
+  "issues": [
+    {
+      "cause": "Command '['node', 'renderer/render.mjs', '--candidate-project', 'candidates/selection-control/baseline.json', '--lossless', '--out', 'evidence/runs/14701b7c1d954af48a6311ea2e67f55a/replay.mp4']' returned non-zero exit status 1.",
+      "entry": "restaurant-selection-control",
+      "property": "execution",
+      "route": "learn"
+    }
+  ],
+  "revision": "cc099594cc26ffdc5a299e964b06998d729ca8b5df710b3e9f0e7557bb33233b",
+  "route": "learn",
+  "run": "control-precision-encode",
+  "spec_sha256": "4865e45336b9892893999b8b3f6c443225a64dd008ae2ad60cdd7a93619bdff8",
+  "status": "rejected",
+  "usage": {
+    "tokens": null,
+    "wall_seconds": 16.482
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "kind": "drift",
+  "passed": true,
+  "failures": [],
+  "reference_sha256": "f2211f1d2cc77e1747ad030e4f1f999ff8335edcbceb9ba6286f6d0ad882b166",
+  "candidate_sha256": "4b9d9fb77c9e4498c03b7589f92066c893a35ddb3ca7cb33ebc39602fc08d7e9",
+  "ledger_sha256": "cbe4f2b5bb2c0b9a9e2a8eb8437c3ac66cae32042e972b8e3804816977ae28dc",
+  "paper_sha256": "95cb8ea6fc8a47523c02daa195fdd30755652d76564e8dd122cda9865e2d749a",
+  "input_color_profiles": {
+    "donor": {
+      "icc_sha256": null,
+      "gamma": null,
+      "srgb_intent": null
+    },
+    "react": {
+      "icc_sha256": null,
+      "gamma": null,
+      "srgb_intent": null
+    },
+    "paper": {
+      "icc_sha256": "c27bdc9d7c3d977bae03075ec2d09a276c13f11aa940e05d2a76206d8b4ada88",
+      "gamma": null,
+      "srgb_intent": null
+    }
+  },
+  "comparison_color_space": "sRGB; untagged RGB input interpreted as sRGB",
+  "pairs": [
+    {
+      "inputs": [
+        "donor",
+        "paper"
+      ],
+      "actors": [
+        {
+          "id": "empty outline",
+          "boxes": [
+            [
+              17,
+              15,
+              56,
+              56
+            ],
+            [
+              17,
+              15,
+              56,
+              56
+            ]
+          ],
+          "channel_mae": [
+            4.24024024024024,
+            4.240427927927928,
+            4.240427927927928,
+            0.0
+          ]
+        },
+        {
+          "id": "fixed sheet surface",
+          "boxes": [
+            [
+              2,
+              2,
+              10,
+              10
+            ],
+            [
+              2,
+              2,
+              10,
+              10
+            ]
+          ],
+          "channel_mae": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        2.670250472589792,
+        2.670368620037807,
+        2.670368620037807,
+        0.0
+      ]
+    },
+    {
+      "inputs": [
+        "donor",
+        "react"
+      ],
+      "actors": [
+        {
+          "id": "empty outline",
+          "boxes": [
+            [
+              17,
+              15,
+              56,
+              56
+            ],
+            [
+              17,
+              15,
+              56,
+              56
+            ]
+          ],
+          "channel_mae": [
+            4.240615615615615,
+            4.240615615615615,
+            4.240615615615615,
+            0.0
+          ]
+        },
+        {
+          "id": "fixed sheet surface",
+          "boxes": [
+            [
+              2,
+              2,
+              10,
+              10
+            ],
+            [
+              2,
+              2,
+              10,
+              10
+            ]
+          ],
+          "channel_mae": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        2.6704867674858224,
+        2.6704867674858224,
+        2.6704867674858224,
+        0.0
+      ]
+    },
+    {
+      "inputs": [
+        "paper",
+        "react"
+      ],
+      "actors": [
+        {
+          "id": "empty outline",
+          "boxes": [
+            [
+              17,
+              15,
+              56,
+              56
+            ],
+            [
+              17,
+              15,
+              56,
+              56
+            ]
+          ],
+          "channel_mae": [
+            0.00037537537537537537,
+            0.00018768768768768769,
+            0.00018768768768768769,
+            0.0
+          ]
+        },
+        {
+          "id": "fixed sheet surface",
+          "boxes": [
+            [
+              2,
+              2,
+              10,
+              10
+            ],
+            [
+              2,
+              2,
+              10,
+              10
+            ]
+          ],
+          "channel_mae": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        0.00023629489603024575,
+        0.00011814744801512288,
+        0.00011814744801512288,
+        0.0
+      ]
+    }
+  ]
+}

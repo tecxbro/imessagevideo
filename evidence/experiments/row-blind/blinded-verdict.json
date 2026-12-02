@@ -1,0 +1,54 @@
+{
+  "observations": [
+    {
+      "frame": 8,
+      "label": "Version-1",
+      "observation": "At 1440×1080, an unwanted speech bubble with partial black text occupies the left gutter around x150–249, y422–570; an outlined check pill appears around x118–249, y611–695. Both are absent from Reference and also appear in the edit."
+    },
+    {
+      "frame": 8,
+      "label": "Version-1",
+      "observation": "Baseline correctly selects Zareen’s at frame 8 and holds through frame 20. However, unselected circles have thicker gray outlines than Reference’s thin dark outlines, and text metrics differ."
+    },
+    {
+      "frame": 0,
+      "label": "Version-1",
+      "observation": "Transfer changes the first-row photograph and exposes the clipped lower edge of the replacement name. Most of the name remains outside the source camera, so its full spelling cannot be verified visually; clipping is not itself a failure."
+    },
+    {
+      "frame": 8,
+      "label": "Version-1",
+      "observation": "Edit correctly transfers selection to the clipped first row while leaving Zareen’s unselected, holding through frame 20. The unwanted gutter graphics and styling deviations persist, so the transfer does not pass fidelity review."
+    },
+    {
+      "frame": 8,
+      "label": "Version-2",
+      "observation": "Baseline correctly selects Zareen’s at frame 8, but the check disk is a muted blue instead of Reference’s bright cyan-blue, and its white tick is larger. Secondary text is visibly thinner with different spacing; unselected circles have heavier gray outlines."
+    },
+    {
+      "frame": 8,
+      "label": "Version-2",
+      "observation": "A stray gray speech-bubble sliver protrudes into the left gutter around x236–249, y716–813 in both baseline and edit. Reference has a clean gutter."
+    },
+    {
+      "frame": 0,
+      "label": "Version-2",
+      "observation": "Transfer visibly swaps the first-row photograph and changes the clipped name fragment. The camera hides nearly all of the name, preventing verification of its full spelling; the first-row clipping broadly follows Reference."
+    },
+    {
+      "frame": 8,
+      "label": "Version-2",
+      "observation": "Edit selects the first row at frame 8 and keeps Zareen’s unselected through frame 20. Timing transfers correctly, but the incorrect blue, typography, circle outlines, and gutter artifact remain."
+    }
+  ],
+  "verdicts": [
+    {
+      "label": "Version-1",
+      "pass": false
+    },
+    {
+      "label": "Version-2",
+      "pass": false
+    }
+  ]
+}

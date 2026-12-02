@@ -1,0 +1,551 @@
+{
+  "schema": 1,
+  "kind": "drift",
+  "passed": false,
+  "failures": [
+    "donor/paper/Khazana title ink: local color or alpha",
+    "donor/paper/Zareen’s name ink: local color or alpha",
+    "donor/paper/Darbar distance ink: landmark geometry",
+    "donor/paper/restaurant photo interior on row three: local color or alpha",
+    "donor/paper/empty choice outline: landmark absent",
+    "donor/react/Khazana title ink: local color or alpha",
+    "donor/react/Zareen’s name ink: local color or alpha",
+    "donor/react/Darbar distance ink: landmark geometry",
+    "donor/react/restaurant photo interior on row three: local color or alpha",
+    "donor/react/empty choice outline: landmark absent",
+    "paper/react/Khazana title ink: local color or alpha",
+    "paper/react/Zareen’s name ink: local color or alpha",
+    "paper/react/Darbar distance ink: landmark geometry",
+    "paper/react/restaurant photo interior on row three: local color or alpha",
+    "paper/react/empty choice outline: landmark absent"
+  ],
+  "reference_sha256": "cc777754709a8a40c62b28d2b69ff0a1140d714cc74bef77b4ef3a46817a0abc",
+  "candidate_sha256": "5805aa075f10f8baf18616d5ce6d32fb9b5af8225b0e69b9eca92a110ea21ff6",
+  "ledger_sha256": "ae87ff9a997a5bfb61b04dd73d37cd31bba4dd59a1dc3adb56d12cd9225a71d8",
+  "paper_sha256": "a69d154ab8c416a20109c05d036b12f8fa52c0b8ddf0eaf9073ff9f0091e2e89",
+  "input_color_profiles": {
+    "donor": {
+      "icc_sha256": null,
+      "gamma": null,
+      "srgb_intent": null
+    },
+    "react": {
+      "icc_sha256": null,
+      "gamma": null,
+      "srgb_intent": null
+    },
+    "paper": {
+      "icc_sha256": "6e72ac49fd45d1275f29daca1038a0b9af5befd0e891af9267f47ab066a5dffb",
+      "gamma": null,
+      "srgb_intent": null
+    }
+  },
+  "comparison_color_space": "sRGB; untagged RGB input interpreted as sRGB",
+  "pairs": [
+    {
+      "inputs": [
+        "donor",
+        "paper"
+      ],
+      "actors": [
+        {
+          "id": "Khazana title ink",
+          "boxes": [
+            [
+              491,
+              233,
+              132,
+              25
+            ],
+            [
+              491,
+              233,
+              133,
+              25
+            ]
+          ],
+          "channel_mae": [
+            5.740804953560372,
+            5.740743034055727,
+            5.716965944272446,
+            0.0
+          ]
+        },
+        {
+          "id": "Zareen’s name ink",
+          "boxes": [
+            [
+              490,
+              488,
+              134,
+              25
+            ],
+            [
+              490,
+              488,
+              136,
+              25
+            ]
+          ],
+          "channel_mae": [
+            5.898259705488622,
+            5.8981258366800535,
+            5.8981258366800535,
+            0.0
+          ]
+        },
+        {
+          "id": "Darbar distance ink",
+          "boxes": [
+            [
+              490,
+              756,
+              270,
+              56
+            ],
+            [
+              489,
+              756,
+              283,
+              57
+            ]
+          ],
+          "channel_mae": [
+            8.977800324675325,
+            8.977800324675325,
+            8.97775974025974,
+            0.0
+          ]
+        },
+        {
+          "id": "sheet left fixed edge on an empty segment",
+          "boxes": [
+            [
+              250,
+              939,
+              40,
+              70
+            ],
+            [
+              250,
+              939,
+              40,
+              70
+            ]
+          ],
+          "channel_mae": [
+            0.9847619047619047,
+            0.9847619047619047,
+            0.9942857142857143,
+            0.0
+          ]
+        },
+        {
+          "id": "sheet right fixed edge on an empty segment",
+          "boxes": [
+            [
+              1150,
+              930,
+              39,
+              70
+            ],
+            [
+              1150,
+              930,
+              40,
+              70
+            ]
+          ],
+          "channel_mae": [
+            0.9620408163265306,
+            0.9620408163265306,
+            0.9620408163265306,
+            0.0
+          ]
+        },
+        {
+          "id": "restaurant photo interior on row three",
+          "boxes": [
+            [
+              315,
+              456,
+              121,
+              82
+            ],
+            [
+              315,
+              456,
+              121,
+              82
+            ]
+          ],
+          "channel_mae": [
+            10.0370892965128,
+            9.908889336827253,
+            10.389639185648054,
+            0.0
+          ]
+        },
+        {
+          "id": "empty choice outline",
+          "boxes": [
+            [
+              1089,
+              494,
+              56,
+              56
+            ],
+            null
+          ],
+          "channel_mae": [
+            10.748490945674044,
+            10.749295774647887,
+            10.749295774647887,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        1.6188978909465022,
+        1.6165586419753089,
+        1.6936966306584365,
+        0.0
+      ]
+    },
+    {
+      "inputs": [
+        "donor",
+        "react"
+      ],
+      "actors": [
+        {
+          "id": "Khazana title ink",
+          "boxes": [
+            [
+              491,
+              233,
+              132,
+              25
+            ],
+            [
+              491,
+              232,
+              133,
+              25
+            ]
+          ],
+          "channel_mae": [
+            11.018390092879256,
+            11.018390092879256,
+            11.030526315789475,
+            0.0
+          ]
+        },
+        {
+          "id": "Zareen’s name ink",
+          "boxes": [
+            [
+              490,
+              488,
+              134,
+              25
+            ],
+            [
+              491,
+              487,
+              134,
+              25
+            ]
+          ],
+          "channel_mae": [
+            10.090562248995985,
+            10.090562248995985,
+            10.090562248995985,
+            0.0
+          ]
+        },
+        {
+          "id": "Darbar distance ink",
+          "boxes": [
+            [
+              490,
+              756,
+              270,
+              56
+            ],
+            [
+              489,
+              756,
+              278,
+              55
+            ]
+          ],
+          "channel_mae": [
+            11.471306818181818,
+            11.471306818181818,
+            11.471306818181818,
+            0.0
+          ]
+        },
+        {
+          "id": "sheet left fixed edge on an empty segment",
+          "boxes": [
+            [
+              250,
+              939,
+              40,
+              70
+            ],
+            [
+              250,
+              939,
+              40,
+              70
+            ]
+          ],
+          "channel_mae": [
+            1.7933333333333332,
+            1.7933333333333332,
+            1.802857142857143,
+            0.0
+          ]
+        },
+        {
+          "id": "sheet right fixed edge on an empty segment",
+          "boxes": [
+            [
+              1150,
+              930,
+              39,
+              70
+            ],
+            [
+              1150,
+              930,
+              40,
+              70
+            ]
+          ],
+          "channel_mae": [
+            1.893061224489796,
+            1.893061224489796,
+            1.893061224489796,
+            0.0
+          ]
+        },
+        {
+          "id": "restaurant photo interior on row three",
+          "boxes": [
+            [
+              315,
+              456,
+              121,
+              82
+            ],
+            [
+              315,
+              456,
+              121,
+              82
+            ]
+          ],
+          "channel_mae": [
+            7.881475508969966,
+            7.48437814956662,
+            8.080427333198951,
+            0.0
+          ]
+        },
+        {
+          "id": "empty choice outline",
+          "boxes": [
+            [
+              1089,
+              494,
+              56,
+              56
+            ],
+            null
+          ],
+          "channel_mae": [
+            10.787525150905433,
+            10.787525150905433,
+            10.787525150905433,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        2.02884837962963,
+        2.014005272633745,
+        2.1133764146090535,
+        0.0
+      ]
+    },
+    {
+      "inputs": [
+        "paper",
+        "react"
+      ],
+      "actors": [
+        {
+          "id": "Khazana title ink",
+          "boxes": [
+            [
+              491,
+              233,
+              133,
+              25
+            ],
+            [
+              491,
+              232,
+              133,
+              25
+            ]
+          ],
+          "channel_mae": [
+            10.386191950464397,
+            10.386130030959752,
+            10.386130030959752,
+            0.0
+          ]
+        },
+        {
+          "id": "Zareen’s name ink",
+          "boxes": [
+            [
+              490,
+              488,
+              136,
+              25
+            ],
+            [
+              491,
+              487,
+              134,
+              25
+            ]
+          ],
+          "channel_mae": [
+            10.220950468540831,
+            10.221084337349398,
+            10.221084337349398,
+            0.0
+          ]
+        },
+        {
+          "id": "Darbar distance ink",
+          "boxes": [
+            [
+              489,
+              756,
+              283,
+              57
+            ],
+            [
+              489,
+              756,
+              278,
+              55
+            ]
+          ],
+          "channel_mae": [
+            13.013636363636364,
+            13.013717532467533,
+            13.013758116883118,
+            0.0
+          ]
+        },
+        {
+          "id": "sheet left fixed edge on an empty segment",
+          "boxes": [
+            [
+              250,
+              939,
+              40,
+              70
+            ],
+            [
+              250,
+              939,
+              40,
+              70
+            ]
+          ],
+          "channel_mae": [
+            0.95,
+            0.95,
+            0.95,
+            0.0
+          ]
+        },
+        {
+          "id": "sheet right fixed edge on an empty segment",
+          "boxes": [
+            [
+              1150,
+              930,
+              40,
+              70
+            ],
+            [
+              1150,
+              930,
+              40,
+              70
+            ]
+          ],
+          "channel_mae": [
+            1.4857142857142858,
+            1.4857142857142858,
+            1.4857142857142858,
+            0.0
+          ]
+        },
+        {
+          "id": "restaurant photo interior on row three",
+          "boxes": [
+            [
+              315,
+              456,
+              121,
+              82
+            ],
+            [
+              315,
+              456,
+              121,
+              82
+            ]
+          ],
+          "channel_mae": [
+            13.492642612376537,
+            14.422293892360411,
+            14.323725055432373,
+            0.0
+          ]
+        },
+        {
+          "id": "empty choice outline",
+          "boxes": [
+            null,
+            null
+          ],
+          "channel_mae": [
+            0.07887323943661971,
+            0.0772635814889336,
+            0.0772635814889336,
+            0.0
+          ]
+        }
+      ],
+      "channel_mae": [
+        2.3100778034979426,
+        2.3546289866255146,
+        2.4124292695473253,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "drift": [
+    {
+      "ledger": "candidates/poke-sheet/drift-625.json",
+      "paper": "evidence/paper/states/frame-625.png",
+      "reference": "candidates/poke-sheet/donor-625.png",
+      "render": [
+        "--from",
+        "625",
+        "--to",
+        "625"
+      ],
+      "state": "empty-at-625"
+    },
+    {
+      "ledger": "candidates/poke-sheet/drift-633.json",
+      "paper": "evidence/paper/states/frame-633.png",
+      "reference": "candidates/poke-sheet/donor-633.png",
+      "render": [
+        "--from",
+        "633",
+        "--to",
+        "633"
+      ],
+      "state": "selected-at-633"
+    }
+  ],
+  "edit_ledger": "candidates/poke-sheet/transfer.json",
+  "edit_render": [
+    "--from",
+    "574",
+    "--to",
+    "674",
+    "--transfer"
+  ],
+  "entry": {
+    "actors": [
+      "sheet surface",
+      "sheet content",
+      "four row choices",
+      "third row selection",
+      "scrim"
+    ],
+    "avoid": "Horizontal browsing, reacting to payments, or replacing a single bubble.",
+    "clip": "candidates/poke-sheet/donor-clip.mp4",
+    "dependencies": [
+      "films/poke/content.json",
+      "films/poke/transfer.json",
+      "films/poke/sheet-track.json",
+      "films/poke/art/darbar.png",
+      "films/poke/art/ettan.png",
+      "films/poke/art/khazana.png",
+      "films/poke/art/map.png",
+      "films/poke/art/zareens.png",
+      "evidence/paper/states/frame-625.png",
+      "evidence/paper/states/frame-633.png",
+      "candidates/poke-sheet/replay.json",
+      "candidates/poke-sheet/transfer.json",
+      "candidates/poke-sheet/drift-625.json",
+      "candidates/poke-sheet/drift-633.json",
+      "candidates/poke-sheet/target-photo.png",
+      "candidates/poke-sheet/target-empty.png"
+    ],
+    "description": "Show four restaurant choices over a conversation, with a photo, distance and selectable circle on each row.",
+    "device": "Unknown donor device and OS; 1440×1080 delivery",
+    "donor": {
+      "clock": "30000/1001",
+      "frames": [
+        574,
+        675
+      ],
+      "path": "donors/04-poke/source.mp4",
+      "sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f"
+    },
+    "family": "restaurant-choice-sheet",
+    "filmstrip": "candidates/poke-sheet/filmstrip.png",
+    "fixed": [
+      "panel left and right edges during the row settle, source [625,646)"
+    ],
+    "guide": "candidates/poke-sheet/guide.md",
+    "id": "restaurant-choices-sheet",
+    "implementation": "films/poke/RestaurantSheet.tsx",
+    "kind": "component",
+    "paper": {
+      "artboard": "5H-0",
+      "export": "evidence/paper/states/frame-633.png",
+      "file": "01M8V7BPY2E2KR3P99E31SJ0CC",
+      "page": "p-1-0",
+      "variants": {
+        "empty-at-625": "4P-0",
+        "selected-at-633": "5H-0"
+      }
+    },
+    "states": [
+      "empty-at-625",
+      "selected-at-633"
+    ],
+    "tags": [
+      "restaurant list",
+      "sheet",
+      "single choice",
+      "light",
+      "phone viewport"
+    ],
+    "theme": "light",
+    "thumbnail": "candidates/poke-sheet/thumbnail.png",
+    "use": "Present a readable vertical list when someone needs to choose one place."
+  },
+  "ledger": "candidates/poke-sheet/replay.json",
+  "reference": "donors/04-poke/source.mp4",
+  "render": [
+    "--from",
+    "574",
+    "--to",
+    "674"
+  ],
+  "review_brief": "Compare the complete panel and its backdrop, scrim, text ink, photo crops, four circles, edges and shadow through opening, settling and dismissal. In the transfer the first item must read Little Kyoto Noodle House, show the fourth restaurant’s photograph and receive the blue check; Zareen’s clears. All other content, positions and timing must hold. The first item’s full name can be read around local 26, the selected third ring switches on local 59 in the baseline, and the first ring is fully visible on local 83. Inspect intervening frames as needed.",
+  "review_frames": [
+    0,
+    5,
+    26,
+    51,
+    58,
+    59,
+    71,
+    83,
+    90,
+    100
+  ],
+  "route": "learn",
+  "window": [
+    574,
+    675
+  ]
+}

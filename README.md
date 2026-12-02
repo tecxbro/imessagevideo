@@ -6,6 +6,10 @@ Use one skill to recreate, direct, edit or learn an iMessage video. Paper holds 
 
 The [donor manifest](donors/manifest.json) binds the six films to their original bytes and frame clocks. The [protected archive](https://github.com/tecxbro/imessagevideo/tree/archive/pre-rebuild-2026-12-02) preserves historical projects, renderers and resource packs. [Research packet](evidence/rebuild/2026-12-02/) and [regression evidence](evidence/regressions/) remain accessible independently of the archive.
 
+## Founding milestone
+
+The [Poke implementation and review results](evidence/experiments/README.md) record the editable Paper and React builds, blind decisions, and current release status.
+
 ## Setup and license
 
 Follow [setup and the gate request contract](admission/README.md). To install after cloning, run `python3 install.py`. It verifies the router and single skill layout before switching the discovery link. An existing physical installation is moved to a recoverable backup outside skill discovery.

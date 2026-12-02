@@ -1,0 +1,2452 @@
+{
+  "schema": 1,
+  "kind": "replay",
+  "passed": false,
+  "failures": [
+    "selected Zareen’s control: Actor appearance exceeds declared local bound",
+    "Khazana title ink: Actor appearance exceeds declared local bound",
+    "Zareen’s name ink: Actor appearance exceeds declared local bound",
+    "Darbar distance ink: Actor geometry exceeds 2 px",
+    "Darbar distance ink: Actor appearance exceeds declared local bound",
+    "sheet left fixed edge on an empty segment: Actor appearance exceeds declared local bound",
+    "sheet right fixed edge on an empty segment: Actor appearance exceeds declared local bound",
+    "restaurant photo interior on row three: Actor appearance exceeds declared local bound",
+    "heading at opening checkpoint: Actor appearance exceeds declared local bound",
+    "distance at opening checkpoint: Actor geometry exceeds 2 px",
+    "distance at opening checkpoint: Actor appearance exceeds declared local bound"
+  ],
+  "reference_sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f",
+  "candidate_sha256": "1b8fe58687136ab308a1cb8ccf0096f0504a8090f0a8a5f90c9d49e1c4ca0d6c",
+  "ledger_sha256": "9cc2072f23e5addf464fcda1f0cd581374444fb555e7b668b2a70e7af616d673",
+  "scope": "visual-excerpt",
+  "clock": {
+    "passed": true,
+    "errors": [],
+    "frames": 101,
+    "reference_frames": 1283,
+    "candidate_frames": 101,
+    "maximum_pts_error_seconds": "0",
+    "reference_start_pts": "287287/15000",
+    "candidate_start_pts": "0",
+    "reference_end_pts": "9009/400",
+    "candidate_end_pts": "101101/30000",
+    "same_size": true
+  },
+  "picture": {
+    "checked_frames": 101,
+    "mean_mae": 2.3374731147883314,
+    "worst_cell": {
+      "mae": 26.07966,
+      "reference_frame": 668,
+      "row": 5,
+      "column": 3
+    },
+    "grid_file": "replay.grid.tsv",
+    "grid_sha256": "116cfa79d9bbffbac78b9b394912fca2b0c226888e80c98ef7c9396fdcd24ae1"
+  },
+  "actors": [
+    {
+      "id": "selected Zareen’s control",
+      "passed": false,
+      "failures": [
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          625,
+          false
+        ],
+        [
+          633,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          false
+        ],
+        [
+          633,
+          true
+        ]
+      ],
+      "worst_geometry_px": 1,
+      "worst_geometry_frame": 633,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 626,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 627,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 628,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 629,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 630,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 631,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 632,
+          "reference_xywh": null,
+          "candidate_xywh": null
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            1089,
+            476,
+            57,
+            57
+          ],
+          "candidate_xywh": [
+            1089,
+            475,
+            57,
+            57
+          ]
+        }
+      ],
+      "shared_visible_frames": 13,
+      "worst_roi_mae": 6.5342,
+      "worst_roi_frame": 625
+    },
+    {
+      "id": "Khazana title ink",
+      "passed": false,
+      "failures": [
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "worst_geometry_px": 1,
+      "worst_geometry_frame": 625,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": [
+            491,
+            233,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            232,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 626,
+          "reference_xywh": [
+            491,
+            229,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            228,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 627,
+          "reference_xywh": [
+            491,
+            226,
+            132,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            225,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 628,
+          "reference_xywh": [
+            491,
+            223,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            222,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 629,
+          "reference_xywh": [
+            491,
+            220,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            220,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 630,
+          "reference_xywh": [
+            491,
+            219,
+            132,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            218,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 631,
+          "reference_xywh": [
+            491,
+            217,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            217,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 632,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            216,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            491,
+            216,
+            132,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            215,
+            133,
+            25
+          ]
+        }
+      ],
+      "shared_visible_frames": 21,
+      "worst_roi_mae": 11.2054,
+      "worst_roi_frame": 625
+    },
+    {
+      "id": "Zareen’s name ink",
+      "passed": false,
+      "failures": [
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "worst_geometry_px": 1,
+      "worst_geometry_frame": 625,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": [
+            490,
+            488,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            487,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 626,
+          "reference_xywh": [
+            490,
+            484,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            483,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 627,
+          "reference_xywh": [
+            490,
+            480,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            480,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 628,
+          "reference_xywh": [
+            490,
+            477,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            477,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 629,
+          "reference_xywh": [
+            490,
+            475,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            475,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 630,
+          "reference_xywh": [
+            490,
+            473,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            473,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 631,
+          "reference_xywh": [
+            490,
+            472,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            472,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 632,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            471,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            25
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            490,
+            471,
+            134,
+            24
+          ],
+          "candidate_xywh": [
+            491,
+            470,
+            134,
+            25
+          ]
+        }
+      ],
+      "shared_visible_frames": 21,
+      "worst_roi_mae": 10.972,
+      "worst_roi_frame": 633
+    },
+    {
+      "id": "Darbar distance ink",
+      "passed": false,
+      "failures": [
+        "Actor geometry exceeds 2 px",
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "worst_geometry_px": 8,
+      "worst_geometry_frame": 625,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": [
+            490,
+            756,
+            270,
+            56
+          ],
+          "candidate_xywh": [
+            489,
+            756,
+            278,
+            55
+          ]
+        },
+        {
+          "frame": 626,
+          "reference_xywh": [
+            490,
+            756,
+            270,
+            52
+          ],
+          "candidate_xywh": [
+            489,
+            756,
+            278,
+            51
+          ]
+        },
+        {
+          "frame": 627,
+          "reference_xywh": [
+            490,
+            756,
+            270,
+            49
+          ],
+          "candidate_xywh": [
+            489,
+            756,
+            278,
+            48
+          ]
+        },
+        {
+          "frame": 628,
+          "reference_xywh": [
+            490,
+            756,
+            270,
+            46
+          ],
+          "candidate_xywh": [
+            489,
+            756,
+            278,
+            45
+          ]
+        },
+        {
+          "frame": 629,
+          "reference_xywh": [
+            490,
+            778,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            778,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 630,
+          "reference_xywh": [
+            490,
+            776,
+            270,
+            22
+          ],
+          "candidate_xywh": [
+            489,
+            776,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 631,
+          "reference_xywh": [
+            490,
+            775,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            775,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 632,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            774,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            490,
+            774,
+            270,
+            21
+          ],
+          "candidate_xywh": [
+            489,
+            773,
+            278,
+            21
+          ]
+        }
+      ],
+      "shared_visible_frames": 21,
+      "worst_roi_mae": 11.6709,
+      "worst_roi_frame": 625
+    },
+    {
+      "id": "sheet left fixed edge on an empty segment",
+      "passed": false,
+      "failures": [
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "worst_geometry_px": 0,
+      "worst_geometry_frame": null,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 626,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 627,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 628,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 629,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 630,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 631,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 632,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            250,
+            939,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            250,
+            939,
+            40,
+            70
+          ]
+        }
+      ],
+      "shared_visible_frames": 21,
+      "worst_roi_mae": 2.0081,
+      "worst_roi_frame": 632
+    },
+    {
+      "id": "sheet right fixed edge on an empty segment",
+      "passed": false,
+      "failures": [
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "worst_geometry_px": 1,
+      "worst_geometry_frame": 625,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": [
+            1150,
+            930,
+            39,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 626,
+          "reference_xywh": [
+            1150,
+            930,
+            39,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 627,
+          "reference_xywh": [
+            1150,
+            930,
+            39,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 628,
+          "reference_xywh": [
+            1150,
+            930,
+            39,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 629,
+          "reference_xywh": [
+            1150,
+            930,
+            39,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 630,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 631,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 632,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ],
+          "candidate_xywh": [
+            1150,
+            930,
+            40,
+            70
+          ]
+        }
+      ],
+      "shared_visible_frames": 21,
+      "worst_roi_mae": 2.0788,
+      "worst_roi_frame": 630
+    },
+    {
+      "id": "restaurant photo interior on row three",
+      "passed": false,
+      "failures": [
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          625,
+          true
+        ]
+      ],
+      "worst_geometry_px": 0,
+      "worst_geometry_frame": null,
+      "landmarks": [
+        {
+          "frame": 625,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 626,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 627,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 628,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 629,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 630,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 631,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 632,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 633,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 634,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 635,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 636,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 637,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 638,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 639,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 640,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 641,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 642,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 643,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 644,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        },
+        {
+          "frame": 645,
+          "reference_xywh": [
+            315,
+            456,
+            121,
+            82
+          ],
+          "candidate_xywh": [
+            315,
+            456,
+            121,
+            82
+          ]
+        }
+      ],
+      "shared_visible_frames": 21,
+      "worst_roi_mae": 10.1,
+      "worst_roi_frame": 629
+    },
+    {
+      "id": "heading at opening checkpoint",
+      "passed": false,
+      "failures": [
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          600,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          600,
+          true
+        ]
+      ],
+      "worst_geometry_px": 0,
+      "worst_geometry_frame": null,
+      "landmarks": [
+        {
+          "frame": 600,
+          "reference_xywh": [
+            315,
+            251,
+            653,
+            46
+          ],
+          "candidate_xywh": [
+            315,
+            251,
+            653,
+            46
+          ]
+        }
+      ],
+      "shared_visible_frames": 1,
+      "worst_roi_mae": 12.4658,
+      "worst_roi_frame": 600
+    },
+    {
+      "id": "distance at opening checkpoint",
+      "passed": false,
+      "failures": [
+        "Actor geometry exceeds 2 px",
+        "Actor appearance exceeds declared local bound"
+      ],
+      "reference_states": [
+        [
+          600,
+          true
+        ]
+      ],
+      "candidate_states": [
+        [
+          600,
+          true
+        ]
+      ],
+      "worst_geometry_px": 6,
+      "worst_geometry_frame": 600,
+      "landmarks": [
+        {
+          "frame": 600,
+          "reference_xywh": [
+            491,
+            581,
+            273,
+            25
+          ],
+          "candidate_xywh": [
+            490,
+            580,
+            279,
+            26
+          ]
+        }
+      ],
+      "shared_visible_frames": 1,
+      "worst_roi_mae": 13.0543,
+      "worst_roi_frame": 600
+    }
+  ],
+  "audio": {
+    "mode": "visual-only",
+    "checked": false
+  }
+}

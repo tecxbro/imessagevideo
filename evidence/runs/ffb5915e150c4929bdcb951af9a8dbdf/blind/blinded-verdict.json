@@ -1,0 +1,40 @@
+{
+  "observations": [
+    {
+      "frame": 0,
+      "label": "Version-1",
+      "observation": "Native 92×92 baseline correctly starts empty. Outline bounds match the reference, but additional gray ringing surrounds the upper arc and inner edge."
+    },
+    {
+      "frame": 1,
+      "label": "Version-1",
+      "observation": "Selection occurs on the correct frame, but fidelity fails: the disk extends higher, the check’s rising stroke is more stair-stepped, its upper tip is irregular, and its bottom join is broader. Blue mottling and cyan/yellow surrounding pixels exceed the reference."
+    },
+    {
+      "frame": 9,
+      "label": "Version-1",
+      "observation": "Inspected all ten decoded frames at native size and enlarged. Frames 1–9 hold the same divergent selected image; no further state transitions or backing movement occur."
+    },
+    {
+      "frame": 0,
+      "label": "Version-1",
+      "observation": "Transfer starts selected as required, but repeats the baseline’s incorrect disk contour, check strokes, join, and surrounding color artifacts."
+    },
+    {
+      "frame": 1,
+      "label": "Version-1",
+      "observation": "Transfer correctly switches to empty and holds through frame 9. The outline returns to reference bounds, but retains visible gray ringing. The selected disk’s higher contour produces a small apparent vertical shift when emptied."
+    },
+    {
+      "frame": 0,
+      "label": "Version-1",
+      "observation": "Direct playback was attempted for all three MP4s but failed because SDL had no available display. Every decoded frame was inspected instead. No editable source was supplied, so source editability remains unverified."
+    }
+  ],
+  "verdicts": [
+    {
+      "label": "Version-1",
+      "pass": false
+    }
+  ]
+}

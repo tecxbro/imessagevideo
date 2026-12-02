@@ -1,0 +1,130 @@
+{
+  "mode": "candidate",
+  "candidateRevision": "c3aa03810845313799b8d8fd0618ca8551e3c4bb568b1b401febb7de964ab588",
+  "precision": true,
+  "inputPropsSha256": "55757be7146b2b20b14ac1287717c75b7461b732f69f4f8862f2d57bea4c6acb",
+  "entries": [
+    {
+      "actor": "first-state",
+      "id": "restaurant-selection-control",
+      "revision": "c3aa03810845313799b8d8fd0618ca8551e3c4bb568b1b401febb7de964ab588",
+      "kind": "component",
+      "range": [
+        0,
+        1
+      ],
+      "propsHash": "4d773e451e1c1a4982f4e332848f1ac486208da6e2264177afe19a0b78f73f54",
+      "implementation": "32dfed899a49b993ff82d1a19f90852b48dd33db5db8acc4cf194f9a45fe456f",
+      "parent": null
+    },
+    {
+      "actor": "second-state",
+      "id": "restaurant-selection-control",
+      "revision": "c3aa03810845313799b8d8fd0618ca8551e3c4bb568b1b401febb7de964ab588",
+      "kind": "component",
+      "range": [
+        1,
+        10
+      ],
+      "propsHash": "b2f65931fc65a0acb4bf7a83b48d445b6743b93382c33a7d92214e651e052bc6",
+      "implementation": "32dfed899a49b993ff82d1a19f90852b48dd33db5db8acc4cf194f9a45fe456f",
+      "parent": null
+    }
+  ],
+  "approvedManifest": "f65b36057b1b48860873c56c97f6046b80cf16dc34546a0bea00932fee4e5ab2",
+  "executed": {
+    "first-state@c3aa03810845313799b8d8fd0618ca8551e3c4bb568b1b401febb7de964ab588": [
+      [
+        0,
+        1
+      ]
+    ]
+  },
+  "composition": "ApprovedFilm",
+  "revision": "f16ceac89ffc75b66760d0cecfdbbf682bcf5bea017cad1dee95d98455b3de9e",
+  "implementation": {
+    "renderer/package-lock.json": "a7cb1ec0b21b6743c0fd0610c5deb76c2abd261404638afd5308aab288ba1371",
+    "renderer/render.mjs": "054fae13181aa9781ba0f6854da38cbc24c867d42ac64fa5707693f1f912d567",
+    "renderer/project.mjs": "8d793824a437371da50729bac2d6a64e6577b5716c7f006cfe17044a0eb5acad",
+    "patches/prepare.py": "daa724390f56330278d1e89435992ef431ac62419c899141a541f200f53bbd49",
+    "renderer/src/Project.tsx": "24150c1b6fb0ebc2e8bb9e75a0782ec5d2d82e90a6cbb55bcd67bb7d00a9af96",
+    "vendor/imessage-ui/pin.json": "ebf4a67720fd3408da03f44a9a2d8068bf55d512bfd686bdcbbee71dd1d3e54c",
+    "patches/01-composer.patch": "169b6b546e2a3697043c27ce0b1df94325d88e7fbe965916cc258d703a9a423e",
+    "patches/02-tapback.patch": "cbc859e93dee0f4d8c47ecc338da63152f7035aad133e3d14a160edc525ce56a",
+    "patches/03-keyboard.patch": "26410b615ca023fec02f9f1f19e02d7858cdbf868714eff4e087135a7071c1b6",
+    "renderer/stage-entry.py": "0b188439daeb9207b956a4b765aedcbf32e795a41461e42f3c27d0724c2c5185",
+    "candidates/selection-control/donor-clip.mp4": "db56fc58d755e70dfe06c4e0f8ce3ca1129401fedbd02334b6d73f2bdc0bbfdc",
+    "candidates/selection-control/edit-ledger.json": "f12dba457305f3b2eb51faef63c6926d824a44b5b13aac1f20c225fc6e07ed7f",
+    "candidates/selection-control/empty-donor.png": "f2211f1d2cc77e1747ad030e4f1f999ff8335edcbceb9ba6286f6d0ad882b166",
+    "candidates/selection-control/empty-drift.json": "cbe4f2b5bb2c0b9a9e2a8eb8437c3ac66cae32042e972b8e3804816977ae28dc",
+    "candidates/selection-control/empty-paper.png": "95cb8ea6fc8a47523c02daa195fdd30755652d76564e8dd122cda9865e2d749a",
+    "candidates/selection-control/filmstrip.png": "d2a2b0a6722b5da5c03fb49aa5fcb74dbe21f0b5d41aba84080108d994873754",
+    "candidates/selection-control/guide.md": "c10b1da7b4b60f882ba3749b99a93d8a830c8737702c3132d4e31944c1758f9e",
+    "candidates/selection-control/precision/Control.tsx": "32dfed899a49b993ff82d1a19f90852b48dd33db5db8acc4cf194f9a45fe456f",
+    "candidates/selection-control/precision/baseline.json": "5facf3014930190c13cb59b6d3c264f2dd0f19a26579b078b65fd787b34dd15c",
+    "candidates/selection-control/precision/selected-master.png": "cd14f1064b1da8a5e7b0b33219e0699f5ca8d1975e191b5618d86733c377d694",
+    "candidates/selection-control/precision/selected-paper.png": "14cdf45b99f8ce7f382638cb3cf38ffbb7ad609c6cb1c92ab7804c08c41e6873",
+    "candidates/selection-control/precision/selected.jsx": "e0e6fec263689f451cd00cfb474c72ff177f5bc04f54bd09c8cf8ce2296e50f6",
+    "candidates/selection-control/precision/transfer.json": "a6b3b913a3846f9164ffcc08cc6d58fbb0cb5ff8bbd91ed95eed84ce6de91848",
+    "candidates/selection-control/replay-ledger.json": "ce6632fa2792a08e158089e6cdcd6d8fa9d8f473e791556f9f70eaf8a13e0f6c",
+    "candidates/selection-control/selected-donor.png": "079f2f8ce6091d591b02c9fe169886920ae8141c953205732b6f82e6f3289b1a",
+    "candidates/selection-control/selected-drift.json": "4f75bb770aaf052e2e823d646a895473e079ce952ef4ba83b8ded96c96824c44",
+    "candidates/selection-control/transfer-empty-target.png": "3168e5dd8c8f7aed1f47a5cf25479540cc18a63b94f30df1db80e32b470fba9d",
+    "evidence/paper/selection-control/empty-srgb.png": "8c83272987f611da4c4e412c16a300240986f8a473df4f86ddec2bbc8bcd1cb0",
+    "evidence/paper/selection-control/empty.jsx": "39fadd81090e86495ee5aaae9f27d9dc15743b82a8a1f17725a3176346cb73da",
+    "evidence/paper/selection-control/fixture.json": "26d082d5fe6c7306d6a1f7dfc9368118567f1fa6bd266209a1389360a21dfecf"
+  },
+  "frameRange": [
+    0,
+    1
+  ],
+  "clock": "30000/1001",
+  "inputProps": {
+    "project": {
+      "candidate": "candidates/selection-control/precision/entry.json",
+      "width": 92,
+      "height": 92,
+      "frames": 10,
+      "clock": "30000/1001",
+      "actors": [
+        {
+          "actor": "first-state",
+          "id": "restaurant-selection-control",
+          "revision": "c3aa03810845313799b8d8fd0618ca8551e3c4bb568b1b401febb7de964ab588",
+          "start": 0,
+          "end": 1,
+          "props": {
+            "selected": false,
+            "x": 13,
+            "y": 11,
+            "previewSurface": {
+              "width": 92,
+              "height": 92,
+              "color": "#fdfdfd"
+            }
+          }
+        },
+        {
+          "actor": "second-state",
+          "id": "restaurant-selection-control",
+          "revision": "c3aa03810845313799b8d8fd0618ca8551e3c4bb568b1b401febb7de964ab588",
+          "start": 1,
+          "end": 10,
+          "props": {
+            "selected": true,
+            "x": 13,
+            "y": 11,
+            "previewSurface": {
+              "width": 92,
+              "height": 92,
+              "color": "#fdfdfd"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "renderer": "remotion@4.0.541",
+  "mediaSha256": "4b9d9fb77c9e4498c03b7589f92066c893a35ddb3ca7cb33ebc39602fc08d7e9",
+  "audio": "silent"
+}

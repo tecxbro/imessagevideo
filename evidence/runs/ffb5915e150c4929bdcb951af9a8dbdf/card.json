@@ -1,0 +1,37 @@
+{
+  "attempt": "ffb5915e150c4929bdcb951af9a8dbdf",
+  "candidate_sha256": "c89d50114d8760fbf69f3b7d1fa32e382c530070af850801a8c179fae6ba13a8",
+  "gates": {
+    "blind": false,
+    "drift": true,
+    "replay": true,
+    "transfer": false
+  },
+  "id": "restaurant-selection-control",
+  "issues": [
+    {
+      "cause": "Unexpected changes outside authorized regions",
+      "entry": "restaurant-selection-control",
+      "property": "transfer",
+      "route": "learn"
+    },
+    {
+      "cause": "Independent reviewer rejected the candidate",
+      "entry": "restaurant-selection-control",
+      "property": "blind",
+      "route": "learn"
+    }
+  ],
+  "reference_sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f",
+  "renderer_revision": "c7b19fc74abd8bd3802fd8d84c037bf1874b854a00d28d924e7267f99c2dd43f",
+  "revision": "cc099594cc26ffdc5a299e964b06998d729ca8b5df710b3e9f0e7557bb33233b",
+  "route": "learn",
+  "run": "ffb5915e150c4929bdcb951af9a8dbdf",
+  "spec_sha256": "1b58034262074853d8384648342fbeb95d631ba55107aa8ba42da4209e21a76b",
+  "status": "rejected",
+  "transfer_sha256": "a58fef6607f0503e928e84bbcf8b3d9ece3331f725f72c677d346e4b7d4eac56",
+  "usage": {
+    "tokens": null,
+    "wall_seconds": 194.344
+  }
+}

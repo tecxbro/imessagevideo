@@ -1,0 +1,289 @@
+{
+  "attempt": "6e94e9c107604933bcc7d0db85a0723c",
+  "candidate_sha256": "1b8fe58687136ab308a1cb8ccf0096f0504a8090f0a8a5f90c9d49e1c4ca0d6c",
+  "gates": {
+    "blind": false,
+    "drift": false,
+    "replay": false,
+    "transfer": false
+  },
+  "id": "restaurant-choices-sheet",
+  "issues": [
+    {
+      "cause": "selected Zareen’s control: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "Khazana title ink: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "Zareen’s name ink: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "Darbar distance ink: Actor geometry exceeds 2 px",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "Darbar distance ink: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "sheet left fixed edge on an empty segment: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "sheet right fixed edge on an empty segment: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "restaurant photo interior on row three: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "heading at opening checkpoint: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "distance at opening checkpoint: Actor geometry exceeds 2 px",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "distance at opening checkpoint: Actor appearance exceeds declared local bound",
+      "entry": "restaurant-choices-sheet",
+      "property": "replay",
+      "route": "learn"
+    },
+    {
+      "cause": "new photograph: edited state witness mismatch",
+      "entry": "restaurant-choices-sheet",
+      "property": "transfer",
+      "route": "learn"
+    },
+    {
+      "cause": "former selection cleared: edited state witness mismatch",
+      "entry": "restaurant-choices-sheet",
+      "property": "transfer",
+      "route": "learn"
+    },
+    {
+      "cause": "Unexpected changes outside authorized regions",
+      "entry": "restaurant-choices-sheet",
+      "property": "transfer",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/Khazana title ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/Zareen’s name ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/Darbar distance ink: landmark geometry",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/restaurant photo interior on row three: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/empty choice outline: landmark absent",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/Khazana title ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/Zareen’s name ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/Darbar distance ink: landmark geometry",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/restaurant photo interior on row three: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/empty choice outline: landmark absent",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/Khazana title ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/Zareen’s name ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/Darbar distance ink: landmark geometry",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/restaurant photo interior on row three: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/empty choice outline: landmark absent",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/selected Zareen’s control: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/Khazana title ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/Zareen’s name ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/Darbar distance ink: landmark geometry",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/paper/restaurant photo interior on row three: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/selected Zareen’s control: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/Khazana title ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/Zareen’s name ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "donor/react/Darbar distance ink: landmark geometry",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/selected Zareen’s control: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/Khazana title ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/Zareen’s name ink: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/Darbar distance ink: landmark geometry",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "paper/react/restaurant photo interior on row three: local color or alpha",
+      "entry": "restaurant-choices-sheet",
+      "property": "drift",
+      "route": "learn"
+    },
+    {
+      "cause": "Independent reviewer rejected the candidate",
+      "entry": "restaurant-choices-sheet",
+      "property": "blind",
+      "route": "learn"
+    }
+  ],
+  "reference_sha256": "a3d5dd064dc4482813a332d7e3821a43d557c015c5cbb5be6ff09b29874db50f",
+  "renderer_revision": "08b09510a6759e8714f64a2e379782b99c3da7815f0b2ab889e4cbb27c90f09f",
+  "revision": "40b06727accc3b5a1723c8f3537ed334dad3db1e58717f94c37737c67c5c235a",
+  "route": "learn",
+  "run": "6e94e9c107604933bcc7d0db85a0723c",
+  "spec_sha256": "320b54f049cad6704d46121a14a7156d7f6f45d009a3f60abf30f94c66b26085",
+  "status": "rejected",
+  "transfer_sha256": "41e78271cca1617d768c1b7a27bf4f15f4ec163edc838aa5586591fe6af38b76",
+  "usage": {
+    "tokens": null,
+    "wall_seconds": 152.731
+  }
+}

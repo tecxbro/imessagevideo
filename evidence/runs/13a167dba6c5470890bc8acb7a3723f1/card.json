@@ -1,0 +1,27 @@
+{
+  "attempt": "13a167dba6c5470890bc8acb7a3723f1",
+  "gates": {
+    "blind": false,
+    "drift": false,
+    "replay": false,
+    "transfer": false
+  },
+  "id": "restaurant-choices-sheet",
+  "issues": [
+    {
+      "cause": "Command '['node', 'renderer/render.mjs', '--from', '574', '--to', '674', '--transfer', '--out', 'evidence/runs/13a167dba6c5470890bc8acb7a3723f1/transfer.mp4']' returned non-zero exit status 1.",
+      "entry": "restaurant-choices-sheet",
+      "property": "execution",
+      "route": "learn"
+    }
+  ],
+  "revision": "40b06727accc3b5a1723c8f3537ed334dad3db1e58717f94c37737c67c5c235a",
+  "route": "learn",
+  "run": "13a167dba6c5470890bc8acb7a3723f1",
+  "spec_sha256": "320b54f049cad6704d46121a14a7156d7f6f45d009a3f60abf30f94c66b26085",
+  "status": "rejected",
+  "usage": {
+    "tokens": null,
+    "wall_seconds": 27.814
+  }
+}
