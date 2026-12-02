@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>iMessage video library</title>
+<script>const base=document.createElement("base");base.href=/\/editions\/[a-f0-9]{64}\//.test(location.pathname)?"../../../":"../";document.head.append(base);</script>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192329;background:#f6f6f2;font:16px system-ui,sans-serif}main{max-width:1100px;margin:8vh auto;padding:0 5vw}h1{font:clamp(40px,7vw,78px)/1.08 Georgia,serif;margin:0 0 24px}h2{font-size:21px}input,select{padding:12px;font:inherit;border:1px solid #a7a9a2;border-radius:6px;background:white}input{width:min(65%,500px)}section{margin-top:24px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}article{padding:18px;background:white;border:1px solid #dcdfd8;border-radius:9px}img{width:100%;aspect-ratio:16/9;object-fit:contain;background:#f1f1ee}a{color:#125d69}#status{color:#515b5c}
+</style><main><h1>iMessage video library</h1><input id="query" type="search" placeholder="Search approved entries" aria-label="Search approved entries"> <select aria-label="Entry type" id="kind"><option value="">All entries</option><option value="motion">Motions</option><option value="component">Components</option></select><p id="status" aria-live="polite"><!--COUNT--> approved entries</p><section><!--CARDS--></section></main>
+<script>
+const query=document.querySelector('#query'),kind=document.querySelector('#kind'),statusText=document.querySelector('#status');
+function filter(){let count=0;for(const item of document.querySelectorAll('article')){item.hidden=(!item.dataset.search.includes(query.value.trim().toLowerCase())||(kind.value&&kind.value!==item.dataset.kind));if(!item.hidden)count++;}statusText.textContent=count+' approved '+(count===1?'entry':'entries');}
+query.addEventListener('input',filter);kind.addEventListener('change',filter);
+</script></html>
